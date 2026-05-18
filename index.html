@@ -1,0 +1,3625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TCS NQT 5-Day Crash Prep — 350+ Most Asked Questions with Explanations</title>
+<meta name="description" content="TCS NQT crash preparation: 100+ Aptitude, 100+ Verbal Ability, 100+ Logical Reasoning & English, 50+ DSA coding questions with explanations and Java/C++/JS/Python solutions." />
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --bg:#0b1020; --bg-2:#11172e; --surface:#151c38; --surface-2:#1b2447;
+    --text:#e9ecf8; --muted:#a3aac7; --border:#2a335b;
+    --primary:#5b8cff; --primary-2:#7aa2ff; --accent:#22d3ee; --good:#22c55e;
+    --apti:#f59e0b; --verbal:#ec4899; --logic:#a855f7; --dsa:#10b981;
+    --radius:14px; --shadow:0 10px 30px rgba(0,0,0,.25);
+    --container:1140px;
+  }
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--primary-2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  img{max-width:100%;display:block}
+  .container{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+  /* HEADER */
+  header.site{position:sticky;top:0;z-index:50;background:rgba(11,16,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:var(--container);margin:0 auto;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+  .brand .logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));display:grid;place-items:center;color:#000;font-weight:900}
+  .nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  .nav ul a{color:var(--text);font-size:14px;opacity:.85}
+  .nav ul a:hover{opacity:1;color:var(--primary-2);text-decoration:none}
+  .menu-btn{display:none;background:transparent;border:1px solid var(--border);color:var(--text);padding:8px 12px;border-radius:8px;cursor:pointer}
+
+  /* HERO */
+  .hero{padding:64px 0 56px;background:radial-gradient(1000px 500px at 80% -100px, rgba(91,140,255,.25), transparent 60%), radial-gradient(700px 400px at 0% 0%, rgba(34,211,238,.18), transparent 60%)}
+  .hero h1{font-size:clamp(28px,5vw,52px);line-height:1.15;margin:0 0 16px;letter-spacing:-.02em}
+  .hero h1 span{background:linear-gradient(90deg,var(--primary-2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{font-size:clamp(16px,2.2vw,19px);color:var(--muted);max-width:760px;margin:0 0 28px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
+  .btn-primary{background:linear-gradient(90deg,var(--primary),var(--accent));color:#08111e}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+  .btn-ghost{background:transparent;border-color:var(--border);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--primary-2);color:var(--primary-2);text-decoration:none}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+  .stat{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;text-align:center}
+  .stat b{display:block;font-size:24px;color:var(--primary-2)}
+  .stat span{color:var(--muted);font-size:13px}
+  .countdown{display:inline-block;margin-top:16px;background:#23163a;color:#ffd6a5;border:1px solid #553a1f;padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px}
+
+  /* SECTIONS */
+  section{padding:56px 0;border-top:1px solid var(--border)}
+  section h2{font-size:clamp(22px,3.4vw,34px);margin:0 0 8px;letter-spacing:-.01em}
+  section .lead{color:var(--muted);max-width:760px;margin:0 0 28px}
+
+  /* CATEGORIES */
+  .cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .cat{background:var(--surface);border:1px solid var(--border);padding:22px;border-radius:var(--radius);text-decoration:none;color:var(--text);transition:transform .15s ease,border-color .15s ease}
+  .cat:hover{transform:translateY(-3px);border-color:var(--primary-2);text-decoration:none}
+  .cat .tag{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-bottom:10px}
+  .cat h3{margin:6px 0;font-size:18px}
+  .cat p{margin:0;color:var(--muted);font-size:14px}
+  .tag-apti{background:rgba(245,158,11,.15);color:#fbbf24}
+  .tag-verbal{background:rgba(236,72,153,.15);color:#f472b6}
+  .tag-logic{background:rgba(168,85,247,.15);color:#c084fc}
+  .tag-dsa{background:rgba(16,185,129,.15);color:#34d399}
+
+  /* Q&A */
+  .qa{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:10px;overflow:hidden}
+  .qa summary{padding:14px 16px;cursor:pointer;font-weight:600;list-style:none;display:flex;gap:10px;align-items:flex-start}
+  .qa summary::-webkit-details-marker{display:none}
+  .qa summary::after{content:"+";margin-left:auto;font-size:20px;color:var(--muted);transition:transform .2s ease}
+  .qa[open] summary::after{content:"−";color:var(--primary-2)}
+  .qa .num{color:var(--primary-2);font-weight:800;min-width:46px;display:inline-block}
+  .qa-body{padding:0 16px 16px;border-top:1px dashed var(--border);background:var(--surface-2)}
+  .qa-body p{margin:10px 0}
+
+  /* DSA tabs */
+  .tabs{margin-top:10px;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#0c1226}
+  .tab-btns{display:flex;flex-wrap:wrap;background:#0a0f22;border-bottom:1px solid var(--border)}
+  .tab-btn{flex:0 0 auto;background:transparent;border:0;color:var(--muted);padding:10px 14px;cursor:pointer;font-weight:700;font-size:13px;letter-spacing:.04em}
+  .tab-btn.active{color:var(--accent);background:rgba(34,211,238,.08);box-shadow:inset 0 -2px 0 var(--accent)}
+  .tab-pane{display:none;margin:0;padding:14px 16px;overflow:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:#cfe7ff;background:#0c1226;white-space:pre;max-height:420px}
+  .tab-pane.active{display:block}
+  .meta{color:var(--muted);font-size:13px;margin-top:8px}
+
+  /* TRAINER */
+  .trainer{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:26px}
+  .avatar{width:160px;height:160px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));display:grid;place-items:center;color:#08111e;font-weight:900;font-size:60px;justify-self:center;box-shadow:var(--shadow)}
+  .trainer h3{margin:0 0 8px;font-size:22px}
+  .trainer p{color:var(--muted);margin:0 0 12px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .chip{background:#1d2750;border:1px solid var(--border);color:#cdd5f6;padding:5px 10px;border-radius:999px;font-size:12px}
+
+  /* CONTACT */
+  .contact{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:22px}
+  .field{display:block;margin-bottom:12px}
+  .field label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+  .field input,.field textarea{width:100%;background:var(--bg-2);border:1px solid var(--border);border-radius:10px;padding:11px 12px;color:var(--text);font:inherit;outline:none;transition:border-color .15s}
+  .field input:focus,.field textarea:focus{border-color:var(--primary-2)}
+  .field textarea{min-height:110px;resize:vertical}
+  .wa-big{display:flex;align-items:center;gap:14px;background:linear-gradient(90deg,#25d366,#128c7e);color:#fff;padding:16px 18px;border-radius:12px;font-weight:800;text-decoration:none}
+  .wa-big:hover{text-decoration:none;filter:brightness(1.05)}
+  .wa-big .icon{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:22px}
+
+  /* FOOTER */
+  footer.site{padding:36px 0 24px;border-top:1px solid var(--border);background:#080d1d;color:var(--muted)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;margin-bottom:18px}
+  .foot-grid h4{color:#fff;margin:0 0 10px;font-size:15px}
+  .foot-grid a{color:var(--muted);display:block;padding:3px 0;font-size:14px}
+  .copyright{border-top:1px solid var(--border);padding-top:14px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  /* RESPONSIVE */
+  @media (max-width: 900px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cats{grid-template-columns:repeat(2,1fr)}
+    .trainer{grid-template-columns:1fr;text-align:center}
+    .contact{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width: 640px){
+    .nav ul{display:none;position:absolute;top:62px;left:0;right:0;background:var(--bg-2);flex-direction:column;padding:14px 20px;gap:10px;border-bottom:1px solid var(--border)}
+    .nav ul.open{display:flex}
+    .menu-btn{display:inline-flex}
+    .cats{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .hero{padding:40px 0}
+    section{padding:40px 0}
+  }
+
+  /* Floating WhatsApp */
+  .fab{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.4);font-size:26px;z-index:60}
+  .fab:hover{text-decoration:none;transform:scale(1.05)}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a class="brand" href="#top"><span class="logo">RS</span> Ram<span style="color:var(--accent)">Sir</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰ Menu</button>
+    <ul id="navList">
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#aptitude">Aptitude</a></li>
+      <li><a href="#verbal">Verbal</a></li>
+      <li><a href="#logical">Reasoning & English</a></li>
+      <li><a href="#dsa">DSA</a></li>
+      <li><a href="#trainer">Trainer</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<a class="fab" href="https://wa.me/919753528324?text=Hi%20Sir,%20I%20need%20TCS%20NQT%20help" target="_blank" rel="noopener" title="WhatsApp">💬</a>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="border-top:0">
+    <div class="container">
+      <span class="countdown">⏳ TCS NQT in 5 Days — Crash Mode Activated</span>
+      <h1>Crack <span>TCS NQT</span> in 5 Days with 350+ Most-Asked Questions</h1>
+      <p>Industry-curated, exam-tested previous-year + predicted questions for <b>Numerical Ability</b>, <b>Verbal Ability</b>, <b>Logical Reasoning</b> and <b>DSA Coding</b> — with step-by-step explanations and code in <b>Java, C++, JavaScript & Python</b>. Job-ready content. Free. Mobile-friendly.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#categories">🚀 Start Practicing</a>
+        <a class="btn btn-ghost" href="https://wa.me/919753528324?text=Hi%20Sir,%20I%20want%20TCS%20NQT%20guidance" target="_blank" rel="noopener">💬 Talk to Trainer</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>112+</b><span>Aptitude Qs</span></div>
+        <div class="stat"><b>105+</b><span>Verbal Qs</span></div>
+        <div class="stat"><b>104+</b><span>Logical + English</span></div>
+        <div class="stat"><b>55+</b><span>DSA Coding</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section id="categories">
+    <div class="container">
+      <h2>Top Question Categories</h2>
+      <p class="lead">Pick a section and jump straight into the most-repeated TCS NQT patterns from 2024–2026 cycles.</p>
+      <div class="cats">
+        <a class="cat" href="#aptitude"><span class="tag tag-apti">Numerical</span><h3>Aptitude</h3><p>Time-speed, %, profit/loss, P&C, ratios, mensuration — 112+ Qs.</p></a>
+        <a class="cat" href="#verbal"><span class="tag tag-verbal">English</span><h3>Verbal Ability</h3><p>Synonyms, antonyms, RC, error-spotting, idioms — 105+ Qs.</p></a>
+        <a class="cat" href="#logical"><span class="tag tag-logic">Reasoning</span><h3>Logical + English</h3><p>Series, coding-decoding, blood relations, syllogism — 104+ Qs.</p></a>
+        <a class="cat" href="#dsa"><span class="tag tag-dsa">Coding</span><h3>DSA</h3><p>Arrays, strings, LL, trees, DP — 55+ Qs, 4 languages.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- APTITUDE -->
+  <section id="aptitude">
+    <div class="container">
+      <h2>🧮 Aptitude — 112+ Most Asked</h2>
+      <p class="lead">Numerical Ability section dominates TCS NQT. These questions cover every repeating topic with crisp explanations.</p>
+      
+        <details class="qa">
+          <summary><span class="num">A1.</span> Trains: Train A 120m long at 54 km/hr crosses a pole in?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8 sec</p>
+            <p><b>Explanation:</b> Speed=54*5/18=15 m/s. Time=120/15=8s.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A2.</span> Two trains 100m &amp; 120m long, opposite dir at 36 &amp; 54 km/hr, cross in?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8.8 sec</p>
+            <p><b>Explanation:</b> Relative=90 km/hr=25 m/s. Time=(100+120)/25=8.8s.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A3.</span> Boat speed 10 km/hr, stream 2 km/hr. Time to go 24 km downstream?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 2 hr</p>
+            <p><b>Explanation:</b> Down=12 km/hr. 24/12=2h.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A4.</span> Upstream speed 6, downstream 10. Stream speed?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 2 km/hr</p>
+            <p><b>Explanation:</b> Stream=(10-6)/2=2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A5.</span> A can do work in 10 days, B in 15 days. Together?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 6 days</p>
+            <p><b>Explanation:</b> 1/10+1/15=1/6 → 6 days.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A6.</span> A &amp; B together 8 days, A alone 12 days. B alone?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 24 days</p>
+            <p><b>Explanation:</b> 1/8-1/12=1/24.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A7.</span> Pipe A fills tank in 6 h, B in 8 h. Together?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 24/7 hr ≈ 3.43h</p>
+            <p><b>Explanation:</b> 1/6+1/8=7/24 → 24/7h.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A8.</span> Pipe A fills in 4h, leak empties in 12h. Time to fill?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 6 h</p>
+            <p><b>Explanation:</b> 1/4-1/12=1/6.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A9.</span> Avg of 1st 10 natural numbers?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 5.5</p>
+            <p><b>Explanation:</b> (1+10)/2=5.5.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A10.</span> Avg of first 20 even numbers?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 21</p>
+            <p><b>Explanation:</b> (2+40)/2=21.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A11.</span> Avg age of 30 students =14. Teacher&#x27;s age included makes 15. Teacher age?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 45</p>
+            <p><b>Explanation:</b> 31*15-30*14=465-420=45.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A12.</span> Find HCF of 24, 36, 60?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 12</p>
+            <p><b>Explanation:</b> Common factors → 12.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A13.</span> LCM of 12, 15, 20?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 60</p>
+            <p><b>Explanation:</b> 60 is smallest common multiple.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A14.</span> Ratio 3:4, sum=49. Numbers?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 21 &amp; 28</p>
+            <p><b>Explanation:</b> 49/7=7. 3*7=21, 4*7=28.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A15.</span> Divide 80 in ratio 3:5?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 30 &amp; 50</p>
+            <p><b>Explanation:</b> 80/8=10.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A16.</span> If A:B=2:3, B:C=4:5 then A:B:C?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8:12:15</p>
+            <p><b>Explanation:</b> Multiply 2:3 by 4 and 3:4 to align B.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A17.</span> CP=400, SP=500. Profit%?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 25%</p>
+            <p><b>Explanation:</b> 100/400*100.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A18.</span> SP=480 with 20% loss. CP?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 600</p>
+            <p><b>Explanation:</b> 480/0.8.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A19.</span> CP=100, marked 25% above, gives 10% discount. SP?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 112.5</p>
+            <p><b>Explanation:</b> 125*0.9.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A20.</span> SI on 5000 at 8% for 3 yr?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1200</p>
+            <p><b>Explanation:</b> 5000*8*3/100.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A21.</span> CI on 10000 at 10% for 2 yr?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 2100</p>
+            <p><b>Explanation:</b> 10000*1.21-10000=2100.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A22.</span> Diff between CI and SI for 2 yr at 10% on 5000?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 50</p>
+            <p><b>Explanation:</b> P(r/100)^2=5000*0.01=50.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A23.</span> Find x: 2x+3=11</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 4</p>
+            <p><b>Explanation:</b> 2x=8.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A24.</span> If 3x-2=10, x?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 4</p>
+            <p><b>Explanation:</b> 3x=12.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A25.</span> Solve: x^2-5x+6=0</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> x=2,3</p>
+            <p><b>Explanation:</b> (x-2)(x-3)=0.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A26.</span> Sum of roots of x^2-7x+10=0?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 7</p>
+            <p><b>Explanation:</b> -b/a.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A27.</span> Product of roots of x^2-7x+10=0?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 10</p>
+            <p><b>Explanation:</b> c/a.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A28.</span> If a=2,b=3 find a^3+b^3?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 35</p>
+            <p><b>Explanation:</b> 8+27.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A29.</span> (a+b)^2 expansion?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> a^2+2ab+b^2</p>
+            <p><b>Explanation:</b> Identity.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A30.</span> (a-b)^3 = ?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> a^3-3a^2b+3ab^2-b^3</p>
+            <p><b>Explanation:</b> Cubic identity.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A31.</span> log(100) base 10?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 2</p>
+            <p><b>Explanation:</b> 10^2=100.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A32.</span> log2(32)?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 5</p>
+            <p><b>Explanation:</b> 2^5=32.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A33.</span> Square root of 144?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 12</p>
+            <p><b>Explanation:</b> 12*12.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A34.</span> Square root of 2025?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 45</p>
+            <p><b>Explanation:</b> 45*45=2025.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A35.</span> Cube root of 729?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 9</p>
+            <p><b>Explanation:</b> 9^3=729.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A36.</span> Time taken to fill ½ tank if full takes 8h?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 4 h</p>
+            <p><b>Explanation:</b> Linear rate.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A37.</span> A clock shows 3:15. Angle between hands?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 7.5°</p>
+            <p><b>Explanation:</b> |30H-5.5M|=|90-82.5|=7.5.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A38.</span> Angle at 4:20?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 10°</p>
+            <p><b>Explanation:</b> |120-110|=10.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A39.</span> How many times do hour &amp; minute hand coincide in 12 h?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 11</p>
+            <p><b>Explanation:</b> Standard.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A40.</span> How many days in 100 years (non-Gregorian rule)?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 36524</p>
+            <p><b>Explanation:</b> 76 normal+24 leap → 76*365+24*366=36524.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A41.</span> Jan 1, 2025 = Wednesday. Jan 1, 2026 = ?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Thursday</p>
+            <p><b>Explanation:</b> 365 mod 7 =1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A42.</span> Probability of getting head in single coin toss?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1/2</p>
+            <p><b>Explanation:</b> Equal.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A43.</span> Two dice, sum=7 probability?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1/6</p>
+            <p><b>Explanation:</b> 6 ways / 36.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A44.</span> Pick a card—king of hearts?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1/52</p>
+            <p><b>Explanation:</b> 1 of 52.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A45.</span> Permutations of word &#x27;APPLE&#x27;?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 60</p>
+            <p><b>Explanation:</b> 5!/2!=60.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A46.</span> Combinations C(5,2)?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 10</p>
+            <p><b>Explanation:</b> 5!/(2!3!).</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A47.</span> In how many ways can 4 people sit in a row?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 24</p>
+            <p><b>Explanation:</b> 4!</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A48.</span> Circular arrangement of 5 people?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 24</p>
+            <p><b>Explanation:</b> (5-1)!</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A49.</span> Area of circle radius 7?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 154</p>
+            <p><b>Explanation:</b> πr²=22/7*49.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A50.</span> Circumference of circle radius 14?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 88</p>
+            <p><b>Explanation:</b> 2πr.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A51.</span> Area of rectangle 8×5?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 40</p>
+            <p><b>Explanation:</b> lb.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A52.</span> Perimeter of square side 9?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 36</p>
+            <p><b>Explanation:</b> 4s.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A53.</span> Volume of cube side 4?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 64</p>
+            <p><b>Explanation:</b> s^3.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A54.</span> Volume of cylinder r=7,h=10?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1540</p>
+            <p><b>Explanation:</b> πr²h=22/7*49*10.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A55.</span> If 5 men do work in 6 days, 10 men in?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 3 days</p>
+            <p><b>Explanation:</b> Inverse.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A56.</span> If 8 workers build wall in 10 days, 4 workers?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 20 days</p>
+            <p><b>Explanation:</b> Inverse proportion.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A57.</span> A is 3 times as old as B. After 5 yr, A=2*B+? Given A=30,B=10 originally?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 5</p>
+            <p><b>Explanation:</b> A=35,B=15 → 2*15+5=35.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A58.</span> Father=4*son. After 20 yr, father=2*son. Son&#x27;s age now?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 10</p>
+            <p><b>Explanation:</b> 4x+20=2(x+20)→x=10.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A59.</span> Speed 60 km/hr → m/s?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 16.67</p>
+            <p><b>Explanation:</b> *5/18.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A60.</span> Distance=300 km, time=5 h. Speed?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 60 km/hr</p>
+            <p><b>Explanation:</b> d/t.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A61.</span> Train crosses 200m platform in 20s at 72 km/hr; length?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 200m</p>
+            <p><b>Explanation:</b> Speed=20 m/s, total=400, train=200.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A62.</span> Sum of angles of polygon n=8?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1080°</p>
+            <p><b>Explanation:</b> (n-2)*180.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A63.</span> Each interior angle of regular hexagon?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 120°</p>
+            <p><b>Explanation:</b> (6-2)*180/6.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A64.</span> Area of triangle base 10 height 8?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 40</p>
+            <p><b>Explanation:</b> ½bh.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A65.</span> Pythagoras 3-4-?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 5</p>
+            <p><b>Explanation:</b> Triple.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A66.</span> Mean of 2,4,6,8,10?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 6</p>
+            <p><b>Explanation:</b> 30/5.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A67.</span> Median of 3,1,4,1,5,9,2?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 3</p>
+            <p><b>Explanation:</b> Sort:1,1,2,3,4,5,9.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A68.</span> Mode of 2,3,3,4,5?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 3</p>
+            <p><b>Explanation:</b> Most frequent.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A69.</span> If x:y=2:3 and y:z=4:5, then x:z?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8:15</p>
+            <p><b>Explanation:</b> x/z=(2/3)*(4/5)=8/15.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A70.</span> Mixture: 40L milk + 10L water. % milk?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 80%</p>
+            <p><b>Explanation:</b> 40/50.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A71.</span> Two cans 4:1 and 3:2 milk:water mixed equally. New ratio?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 7:3</p>
+            <p><b>Explanation:</b> 4/5+3/5=7/5 milk; water=1/5+2/5=3/5 → 7:3.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A72.</span> If 20% of x=40, x?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 200</p>
+            <p><b>Explanation:</b> x=40/0.2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A73.</span> Successive disc 10% and 20%?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 28%</p>
+            <p><b>Explanation:</b> 1-0.9*0.8=0.28.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A74.</span> Population grows 10% yearly, currently 10000. After 2 yr?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 12100</p>
+            <p><b>Explanation:</b> 10000*1.21.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A75.</span> Depreciates 10% yearly from 20000. After 2 yr?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 16200</p>
+            <p><b>Explanation:</b> 20000*0.81.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A76.</span> Cost 8 books = SP 10 books. Loss%?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 20%</p>
+            <p><b>Explanation:</b> Loss=(2/10)=20%.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A77.</span> CP=200, SP=150. Loss%?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 25%</p>
+            <p><b>Explanation:</b> 50/200.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A78.</span> True discount on 1050 due 1 yr at 5%?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 50</p>
+            <p><b>Explanation:</b> 1050*5/105=50.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A79.</span> Find missing: 2,6,12,20,30,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 42</p>
+            <p><b>Explanation:</b> n(n+1).</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A80.</span> Series: 1,4,9,16,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 25</p>
+            <p><b>Explanation:</b> Squares.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A81.</span> Series: 1,8,27,64,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 125</p>
+            <p><b>Explanation:</b> Cubes.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A82.</span> Series: 3,6,12,24,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 48</p>
+            <p><b>Explanation:</b> *2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A83.</span> Series: 100,50,25,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 12.5</p>
+            <p><b>Explanation:</b> /2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A84.</span> Fib next: 1,1,2,3,5,8,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 13</p>
+            <p><b>Explanation:</b> Fibonacci.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A85.</span> If 6 men or 9 women do work in 10 days, 4 men+3 women in?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 10 days</p>
+            <p><b>Explanation:</b> Rate per day: 4/(6*10)+3/(9*10)=1/15+1/30=1/10.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A86.</span> A train passes man in 9s and platform 240m in 24s; speed?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 16 m/s</p>
+            <p><b>Explanation:</b> Length=9s; platform=15s → 240=15s → s=16.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A87.</span> Average speed up 40 km/hr down 60 km/hr same dist?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 48 km/hr</p>
+            <p><b>Explanation:</b> 2*40*60/(100)=48.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A88.</span> Investment ratio 2:3 for time 4:5 → profit ratio?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8:15</p>
+            <p><b>Explanation:</b> 2*4:3*5.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A89.</span> Partner A invests 5000 for 6mo, B 6000 for 4mo. Profit ratio?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 5:4</p>
+            <p><b>Explanation:</b> 30000:24000.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A90.</span> Simple interest doubles in 8 yr; rate?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 12.5%</p>
+            <p><b>Explanation:</b> 100/8.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A91.</span> CI sum doubles in 5 yr; quadruples in?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 10 yr</p>
+            <p><b>Explanation:</b> 2^n property.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A92.</span> If x+1/x=3, x²+1/x²?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 7</p>
+            <p><b>Explanation:</b> (x+1/x)^2-2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A93.</span> If a²+b²=29, a+b=7, ab?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 10</p>
+            <p><b>Explanation:</b> ((a+b)²-(a²+b²))/2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A94.</span> Find x: 3^(x+2)=27</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1</p>
+            <p><b>Explanation:</b> 3^3.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A95.</span> If log x = 2.5, x?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 316.23</p>
+            <p><b>Explanation:</b> 10^2.5.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A96.</span> Sum 1+2+...+100?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 5050</p>
+            <p><b>Explanation:</b> n(n+1)/2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A97.</span> Sum of squares 1..10?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 385</p>
+            <p><b>Explanation:</b> n(n+1)(2n+1)/6.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A98.</span> Sum of cubes 1..5?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 225</p>
+            <p><b>Explanation:</b> (15)².</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A99.</span> A man walks 5 km E, 12 km N. Distance from start?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 13 km</p>
+            <p><b>Explanation:</b> Pythagoras.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A100.</span> If selling price doubles, profit triples. Original profit%?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 100%</p>
+            <p><b>Explanation:</b> Let CP=100,SP=200; 3p=SP&#x27;-CP and SP&#x27;=2*200=400 → p=100.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A101.</span> Two numbers ratio 5:7 LCM 140. Numbers?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 20 &amp; 28</p>
+            <p><b>Explanation:</b> HCF=4.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A102.</span> Find unit digit of 7^100?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1</p>
+            <p><b>Explanation:</b> Cycle 7,9,3,1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A103.</span> Unit digit of 2^31?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8</p>
+            <p><b>Explanation:</b> Cycle 2,4,8,6.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A104.</span> Remainder 7^100 / 5?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1</p>
+            <p><b>Explanation:</b> 7%5=2, cycle 2,4,3,1 → 100%4=0 → 1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A105.</span> Sum of digits divisibility 9 — is 12345 divisible?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> No</p>
+            <p><b>Explanation:</b> Sum=15 not div by 9.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A106.</span> Number divisible by 11 if?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Alt sum divisible by 11</p>
+            <p><b>Explanation:</b> Rule.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A107.</span> Pipe fills 4h, with leak 6h. Leak alone empty in?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 12 h</p>
+            <p><b>Explanation:</b> 1/4-1/6=1/12.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A108.</span> Mean of 10 nums=20. New num 31 added, new mean?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 21</p>
+            <p><b>Explanation:</b> (200+31)/11.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A109.</span> If 3 pumps fill in 12h, how many pumps to fill in 4h?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 9</p>
+            <p><b>Explanation:</b> Inverse.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A110.</span> 60 students avg marks=70. 5 left avg=80. New avg?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 69.09</p>
+            <p><b>Explanation:</b> (4200-400)/55.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A111.</span> Chord length distance 5 from centre, radius 13?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 24</p>
+            <p><b>Explanation:</b> 2√(13²-5²).</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">A112.</span> Find compound ratio 2:3 and 4:5?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8:15</p>
+            <p><b>Explanation:</b> Multiply.</p>
+          </div>
+        </details>
+    </div>
+  </section>
+
+  <!-- VERBAL -->
+  <section id="verbal">
+    <div class="container">
+      <h2>📚 Verbal Ability — 105+ Most Asked</h2>
+      <p class="lead">Master grammar, vocabulary, and reading comprehension — common patterns from 2025 & 2026 papers.</p>
+      
+        <details class="qa">
+          <summary><span class="num">V1.</span> Synonym of &#x27;Abundant&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Plentiful</p>
+            <p><b>Explanation:</b> Both mean &#x27;in large quantity&#x27;.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V2.</span> Synonym of &#x27;Benevolent&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Kind</p>
+            <p><b>Explanation:</b> Kind/generous.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V3.</span> Synonym of &#x27;Candid&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Frank</p>
+            <p><b>Explanation:</b> Open &amp; honest.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V4.</span> Synonym of &#x27;Diligent&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Hardworking</p>
+            <p><b>Explanation:</b> Careful &amp; persistent.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V5.</span> Synonym of &#x27;Eloquent&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Articulate</p>
+            <p><b>Explanation:</b> Fluent speaker.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V6.</span> Synonym of &#x27;Frugal&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Thrifty</p>
+            <p><b>Explanation:</b> Economical.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V7.</span> Synonym of &#x27;Genuine&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Authentic</p>
+            <p><b>Explanation:</b> Real.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V8.</span> Synonym of &#x27;Hostile&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Antagonistic</p>
+            <p><b>Explanation:</b> Unfriendly.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V9.</span> Synonym of &#x27;Indolent&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Lazy</p>
+            <p><b>Explanation:</b> Lazy.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V10.</span> Synonym of &#x27;Jovial&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Cheerful</p>
+            <p><b>Explanation:</b> Merry.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V11.</span> Antonym of &#x27;Brave&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Cowardly</p>
+            <p><b>Explanation:</b> Opposite of courageous.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V12.</span> Antonym of &#x27;Begin&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> End</p>
+            <p><b>Explanation:</b> Opposite.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V13.</span> Antonym of &#x27;Captive&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Free</p>
+            <p><b>Explanation:</b> Opposite.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V14.</span> Antonym of &#x27;Doubt&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Trust</p>
+            <p><b>Explanation:</b> Belief.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V15.</span> Antonym of &#x27;Expand&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Contract</p>
+            <p><b>Explanation:</b> Shrink.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V16.</span> Antonym of &#x27;Famous&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Obscure</p>
+            <p><b>Explanation:</b> Unknown.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V17.</span> Antonym of &#x27;Generous&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Stingy</p>
+            <p><b>Explanation:</b> Mean.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V18.</span> Antonym of &#x27;Humble&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Arrogant</p>
+            <p><b>Explanation:</b> Proud.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V19.</span> Antonym of &#x27;Innocent&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Guilty</p>
+            <p><b>Explanation:</b> Opposite.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V20.</span> Antonym of &#x27;Joy&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Sorrow</p>
+            <p><b>Explanation:</b> Sadness.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V21.</span> Choose correct: He ___ to school every day.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> goes</p>
+            <p><b>Explanation:</b> Subject-verb agreement.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V22.</span> Choose correct: She ___ a book now.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> is reading</p>
+            <p><b>Explanation:</b> Present continuous.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V23.</span> Choose correct: They ___ finished work.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> have</p>
+            <p><b>Explanation:</b> Present perfect.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V24.</span> Choose correct: I ___ him yesterday.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> saw</p>
+            <p><b>Explanation:</b> Past simple.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V25.</span> Choose correct: If I ___ rich, I would travel.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> were</p>
+            <p><b>Explanation:</b> 2nd conditional.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V26.</span> Spot error: He don&#x27;t like apples.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> don&#x27;t → doesn&#x27;t</p>
+            <p><b>Explanation:</b> 3rd person singular.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V27.</span> Spot error: One of the boys are missing.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> are → is</p>
+            <p><b>Explanation:</b> Subject &#x27;one&#x27; singular.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V28.</span> Spot error: She is more better than him.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> more better → better</p>
+            <p><b>Explanation:</b> Double comparative.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V29.</span> Spot error: I am liking this song.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> am liking → like</p>
+            <p><b>Explanation:</b> Stative verb.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V30.</span> Spot error: He goed home.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> goed → went</p>
+            <p><b>Explanation:</b> Irregular past.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V31.</span> Idiom: &#x27;Bite the bullet&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Endure pain bravely</p>
+            <p><b>Explanation:</b> Accept difficulty.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V32.</span> Idiom: &#x27;Break the ice&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Initiate conversation</p>
+            <p><b>Explanation:</b> Reduce awkwardness.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V33.</span> Idiom: &#x27;Hit the sack&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Go to sleep</p>
+            <p><b>Explanation:</b> Bed time.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V34.</span> Idiom: &#x27;Piece of cake&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Very easy</p>
+            <p><b>Explanation:</b> Easy task.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V35.</span> Idiom: &#x27;Spill the beans&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Reveal secret</p>
+            <p><b>Explanation:</b> Tell secret.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V36.</span> Idiom: &#x27;Once in a blue moon&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Very rarely</p>
+            <p><b>Explanation:</b> Rare event.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V37.</span> Idiom: &#x27;Cost an arm and a leg&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Very expensive</p>
+            <p><b>Explanation:</b> Costly.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V38.</span> Idiom: &#x27;Let the cat out of the bag&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Reveal a secret</p>
+            <p><b>Explanation:</b> Unintentional reveal.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V39.</span> Idiom: &#x27;Under the weather&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Feeling ill</p>
+            <p><b>Explanation:</b> Sick.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V40.</span> Idiom: &#x27;Burn the midnight oil&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Work late</p>
+            <p><b>Explanation:</b> Late night study.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V41.</span> Fill: He is good ___ English.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> at</p>
+            <p><b>Explanation:</b> Preposition &#x27;good at&#x27;.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V42.</span> Fill: She is married ___ a doctor.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> to</p>
+            <p><b>Explanation:</b> Married to.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V43.</span> Fill: I am afraid ___ dogs.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> of</p>
+            <p><b>Explanation:</b> Afraid of.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V44.</span> Fill: He insisted ___ paying.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> on</p>
+            <p><b>Explanation:</b> Insist on.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V45.</span> Fill: She succeeded ___ her plan.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> in</p>
+            <p><b>Explanation:</b> Succeed in.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V46.</span> Fill: We arrived ___ the station.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> at</p>
+            <p><b>Explanation:</b> Specific place.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V47.</span> Fill: He died ___ cancer.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> of</p>
+            <p><b>Explanation:</b> Died of (disease).</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V48.</span> Fill: Sit ___ the chair.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> on</p>
+            <p><b>Explanation:</b> Preposition.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V49.</span> Fill: Different ___ that.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> from</p>
+            <p><b>Explanation:</b> American/British: different from.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V50.</span> Fill: Composed ___ atoms.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> of</p>
+            <p><b>Explanation:</b> Made up of.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V51.</span> Active→Passive: She writes a letter.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> A letter is written by her.</p>
+            <p><b>Explanation:</b> Object+is/are+pp.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V52.</span> Active→Passive: He has finished work.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Work has been finished by him.</p>
+            <p><b>Explanation:</b> Present perfect.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V53.</span> Direct→Indirect: He said, &#x27;I am happy.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> He said that he was happy.</p>
+            <p><b>Explanation:</b> Tense back-shift.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V54.</span> Direct→Indirect: She said, &#x27;I will come.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> She said that she would come.</p>
+            <p><b>Explanation:</b> Will → would.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V55.</span> Choose noun form of &#x27;Decide&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Decision</p>
+            <p><b>Explanation:</b> Noun form.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V56.</span> Choose adj form of &#x27;Beauty&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Beautiful</p>
+            <p><b>Explanation:</b> Adj form.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V57.</span> Choose verb form of &#x27;Strength&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Strengthen</p>
+            <p><b>Explanation:</b> Verb form.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V58.</span> Choose adverb of &#x27;Quick&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Quickly</p>
+            <p><b>Explanation:</b> -ly suffix.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V59.</span> One word: &#x27;One who can&#x27;t read or write&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Illiterate</p>
+            <p><b>Explanation:</b> Definition.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V60.</span> One word: &#x27;Government by people&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Democracy</p>
+            <p><b>Explanation:</b> Greek root.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V61.</span> One word: &#x27;A person who knows many languages&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Polyglot</p>
+            <p><b>Explanation:</b> Multi-lingual.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V62.</span> One word: &#x27;Life history written by self&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Autobiography</p>
+            <p><b>Explanation:</b> Self life story.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V63.</span> One word: &#x27;Place to keep books&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Library</p>
+            <p><b>Explanation:</b> -ary place.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V64.</span> One word: &#x27;Fear of heights&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Acrophobia</p>
+            <p><b>Explanation:</b> Phobia.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V65.</span> One word: &#x27;Animals living on land &amp; water&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Amphibians</p>
+            <p><b>Explanation:</b> Bio term.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V66.</span> One word: &#x27;Speech without preparation&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Extempore</p>
+            <p><b>Explanation:</b> Impromptu.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V67.</span> One word: &#x27;Doctor for eyes&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Ophthalmologist</p>
+            <p><b>Explanation:</b> Specialist.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V68.</span> One word: &#x27;Killing of brother&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Fratricide</p>
+            <p><b>Explanation:</b> -cide.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V69.</span> Para jumble: which is opener? P:Then he ran. Q:He saw a snake. R:He came home. S:He was scared.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Q-S-P-R</p>
+            <p><b>Explanation:</b> Cause→effect order.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V70.</span> Best sequence: 1) Wake up 2) Brush teeth 3) Drink water 4) Take bath</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1-3-2-4</p>
+            <p><b>Explanation:</b> Logical morning order.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V71.</span> Reading: &#x27;AI is transforming jobs...&#x27; inference?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> AI changes employment</p>
+            <p><b>Explanation:</b> Direct meaning.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V72.</span> Reading: Tone of &#x27;great achievement&#x27; passage?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Positive</p>
+            <p><b>Explanation:</b> Words like great.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V73.</span> Pronoun: &#x27;Everyone should bring ___ book&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> their</p>
+            <p><b>Explanation:</b> Modern usage.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V74.</span> Article: &#x27;___ honest man&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> An</p>
+            <p><b>Explanation:</b> Vowel sound.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V75.</span> Article: &#x27;___ university&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> A</p>
+            <p><b>Explanation:</b> Consonant sound /ju/.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V76.</span> Pick correctly spelt</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Accommodate</p>
+            <p><b>Explanation:</b> Double c, double m.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V77.</span> Pick correctly spelt</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Separate</p>
+            <p><b>Explanation:</b> Common error.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V78.</span> Pick correctly spelt</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Embarrass</p>
+            <p><b>Explanation:</b> Double r, double s.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V79.</span> Pick correctly spelt</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Privilege</p>
+            <p><b>Explanation:</b> No &#x27;d&#x27;.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V80.</span> Pick correctly spelt</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Mischievous</p>
+            <p><b>Explanation:</b> i before e.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V81.</span> Tense: &#x27;I have been studying for 2 hours&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Present perfect continuous</p>
+            <p><b>Explanation:</b> Form.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V82.</span> Tense: &#x27;He had left before I came&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Past perfect</p>
+            <p><b>Explanation:</b> Past perfect.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V83.</span> Conjunction: &#x27;I will go ___ it rains.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> even if</p>
+            <p><b>Explanation:</b> Concession.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V84.</span> Conjunction: &#x27;Wait ___ I return.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> until</p>
+            <p><b>Explanation:</b> Time.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V85.</span> Voice: &#x27;The cake was eaten by John.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Passive</p>
+            <p><b>Explanation:</b> Be+pp.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V86.</span> Identify clause: &#x27;When he came, I left.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Adverb clause</p>
+            <p><b>Explanation:</b> Time clause.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V87.</span> Identify subject in &#x27;The dog with brown fur barks loudly.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> The dog</p>
+            <p><b>Explanation:</b> Noun phrase subject.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V88.</span> Modal: &#x27;You ___ smoke here.&#x27; (prohibition)</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> must not</p>
+            <p><b>Explanation:</b> Strong prohibition.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V89.</span> Modal: &#x27;It ___ rain today.&#x27; (possibility)</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> may</p>
+            <p><b>Explanation:</b> Possibility.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V90.</span> Phrasal verb &#x27;give up&#x27; means</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Quit</p>
+            <p><b>Explanation:</b> Stop trying.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V91.</span> Phrasal verb &#x27;look after&#x27; means</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Take care of</p>
+            <p><b>Explanation:</b> Caregiving.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V92.</span> Phrasal verb &#x27;put off&#x27; means</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Postpone</p>
+            <p><b>Explanation:</b> Delay.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V93.</span> Phrasal verb &#x27;turn down&#x27; means</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Reject</p>
+            <p><b>Explanation:</b> Refuse.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V94.</span> Phrasal verb &#x27;call off&#x27; means</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Cancel</p>
+            <p><b>Explanation:</b> Cancel event.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V95.</span> Synonym &#x27;Lucid&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Clear</p>
+            <p><b>Explanation:</b> Easily understood.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V96.</span> Antonym &#x27;Concur&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Disagree</p>
+            <p><b>Explanation:</b> Opposite of agree.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V97.</span> Synonym &#x27;Tedious&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Boring</p>
+            <p><b>Explanation:</b> Tiresome.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V98.</span> Antonym &#x27;Vague&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Clear</p>
+            <p><b>Explanation:</b> Definite.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V99.</span> Synonym &#x27;Mitigate&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Lessen</p>
+            <p><b>Explanation:</b> Reduce.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V100.</span> Antonym &#x27;Pristine&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Polluted</p>
+            <p><b>Explanation:</b> Dirty.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V101.</span> Synonym &#x27;Pragmatic&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Practical</p>
+            <p><b>Explanation:</b> Realistic.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V102.</span> Antonym &#x27;Robust&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Weak</p>
+            <p><b>Explanation:</b> Frail.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V103.</span> Synonym &#x27;Tenacious&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Persistent</p>
+            <p><b>Explanation:</b> Firm hold.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V104.</span> Antonym &#x27;Verbose&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Concise</p>
+            <p><b>Explanation:</b> Brief.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">V105.</span> Synonym &#x27;Ambiguous&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Unclear</p>
+            <p><b>Explanation:</b> Two meanings.</p>
+          </div>
+        </details>
+    </div>
+  </section>
+
+  <!-- LOGICAL -->
+  <section id="logical">
+    <div class="container">
+      <h2>🧠 Logical Reasoning + English — 104+ Most Asked</h2>
+      <p class="lead">Series, coding-decoding, blood relations, syllogisms, direction sense, plus high-frequency English drills.</p>
+      
+        <details class="qa">
+          <summary><span class="num">L1.</span> Find odd: 2,3,5,7,11,15</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 15</p>
+            <p><b>Explanation:</b> Others are prime.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L2.</span> Odd: Dog, Cat, Cow, Tiger, Lion</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Cow</p>
+            <p><b>Explanation:</b> Others carnivores.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L3.</span> Series 5,11,23,47,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 95</p>
+            <p><b>Explanation:</b> *2+1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L4.</span> Series 3,9,27,81,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 243</p>
+            <p><b>Explanation:</b> *3.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L5.</span> Series A,C,F,J,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> O</p>
+            <p><b>Explanation:</b> +2,+3,+4,+5.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L6.</span> Series Z,Y,X,W,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> V</p>
+            <p><b>Explanation:</b> -1 each.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L7.</span> If MOUSE→OQWUG, COMP→?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> EQOR</p>
+            <p><b>Explanation:</b> +2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L8.</span> If CAT=24, DOG=26 (sum letters?), find similar — RAT?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 39</p>
+            <p><b>Explanation:</b> 18+1+20=39.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L9.</span> Blood: A&#x27;s father is brother of B&#x27;s mother. B is A&#x27;s?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Cousin</p>
+            <p><b>Explanation:</b> Aunt/uncle relation.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L10.</span> Pointing to a man: &#x27;He is son of my grandfather&#x27;s only son.&#x27; Who?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Brother</p>
+            <p><b>Explanation:</b> Father&#x27;s son.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L11.</span> Direction: Walk 5 N, 3 E, 5 S. Distance from start?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 3 m</p>
+            <p><b>Explanation:</b> Net east 3.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L12.</span> Direction: 10 N, 10 W, 10 S — final from start?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 10 m W</p>
+            <p><b>Explanation:</b> Net west 10.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L13.</span> Coding: if BAT=23, CAT=?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 24</p>
+            <p><b>Explanation:</b> Pos sum 3+1+20.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L14.</span> Statement: All apples are fruits. All fruits are sweet. Concl: All apples are sweet?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> True</p>
+            <p><b>Explanation:</b> Syllogism.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L15.</span> Some cats are dogs. All dogs bark. Concl: Some cats bark?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> True</p>
+            <p><b>Explanation:</b> Valid.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L16.</span> Mirror image of letter &#x27;P&#x27;?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> ꟼ (reversed P)</p>
+            <p><b>Explanation:</b> Mirror flips.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L17.</span> Water image of &#x27;6&#x27;?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Inverted 6 (looks like 9-ish)</p>
+            <p><b>Explanation:</b> Vertical flip.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L18.</span> If 1=A, 2=B then 5+3=?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> H</p>
+            <p><b>Explanation:</b> 8th letter.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L19.</span> Cube painted on outside cut into 27 small cubes. How many have 0 painted faces?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 1</p>
+            <p><b>Explanation:</b> Inner cube.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L20.</span> How many have exactly 2 painted faces?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 12</p>
+            <p><b>Explanation:</b> Edges.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L21.</span> How many have 3 painted faces?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8</p>
+            <p><b>Explanation:</b> Corners.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L22.</span> Clock 4:00 — angle?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 120°</p>
+            <p><b>Explanation:</b> 30*4.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L23.</span> Calendar: Jan 1 2024 Monday → Jan 1 2025?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Wednesday</p>
+            <p><b>Explanation:</b> Leap year +2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L24.</span> Number of triangles in star of David?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8</p>
+            <p><b>Explanation:</b> Standard.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L25.</span> Series 7,14,28,?,112</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 56</p>
+            <p><b>Explanation:</b> *2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L26.</span> Missing: 1,4,9,16,?,36</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 25</p>
+            <p><b>Explanation:</b> Squares.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L27.</span> If South-East becomes North, North-East becomes West. What is West?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> South-East</p>
+            <p><b>Explanation:</b> Rotation 135° anti-clockwise.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L28.</span> Ranking: A is 7th from top, 18th from bottom. Total?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 24</p>
+            <p><b>Explanation:</b> 7+18-1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L29.</span> In a row 25 boys, A is 10th from left. From right?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 16</p>
+            <p><b>Explanation:</b> 25-10+1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L30.</span> Family: M is father of N who is sister of O. O is brother of P. P is M&#x27;s?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Daughter or son</p>
+            <p><b>Explanation:</b> Child of M.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L31.</span> Code: TIGER=12345, RAT=?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 534</p>
+            <p><b>Explanation:</b> R=5,A=?(not given) → assume R-A-T mapping; trick Q — answer based on positions in TIGER only: T=1,I=2,G=3,E=4,R=5 → RAT has A not in mapping. Likely answer: cannot determine.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L32.</span> Statements: No pen is pencil. Some pencils are erasers. Concl: Some erasers are not pens?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> True</p>
+            <p><b>Explanation:</b> Some pencils=erasers, none of those are pens.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L33.</span> Logical: All Bloops are Razzies. All Razzies are Lazzies. So all Bloops are?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Lazzies</p>
+            <p><b>Explanation:</b> Transitive.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L34.</span> Series: AZ, BY, CX, ?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> DW</p>
+            <p><b>Explanation:</b> Letters mirror.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L35.</span> Series: 2A, 4B, 6C, ?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8D</p>
+            <p><b>Explanation:</b> Even+next letter.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L36.</span> In code DELHI=73456 and CALCUTTA=82589662, then CALICUT=?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8251896</p>
+            <p><b>Explanation:</b> Mapping.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L37.</span> If A=1,...Z=26, sum BAT?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 23</p>
+            <p><b>Explanation:</b> 2+1+20.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L38.</span> Decode: PQRS → SRQP means</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Reverse</p>
+            <p><b>Explanation:</b> Order reversed.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L39.</span> Pick odd: Square, Circle, Triangle, Cube</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Cube</p>
+            <p><b>Explanation:</b> 3D among 2D.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L40.</span> Pick odd: 121, 144, 169, 180</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 180</p>
+            <p><b>Explanation:</b> Others squares.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L41.</span> Pick odd: Mercury, Venus, Moon, Mars</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Moon</p>
+            <p><b>Explanation:</b> Others planets.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L42.</span> Pick odd: Carrot, Potato, Tomato, Radish</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Tomato</p>
+            <p><b>Explanation:</b> Others roots.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L43.</span> Series 8,27,64,125,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 216</p>
+            <p><b>Explanation:</b> Cubes.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L44.</span> If &#x27;BLUE&#x27; is coded &#x27;YOFW&#x27; (each shifted differently)... pattern reverse-shift</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> —</p>
+            <p><b>Explanation:</b> Reverse complement A↔Z.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L45.</span> Compl: A↔Z. So BLUE → YOFV</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> YOFV</p>
+            <p><b>Explanation:</b> Each letter mapped to 27-pos.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L46.</span> Direction: Face N, turn 90° right, then 180°. Now facing?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> West</p>
+            <p><b>Explanation:</b> N→E→W.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L47.</span> Logical deduction: Some A are B. Some B are C. So Some A are C?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Not necessarily</p>
+            <p><b>Explanation:</b> Invalid syllogism.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L48.</span> Series: 6,12,21,33,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 48</p>
+            <p><b>Explanation:</b> +6,+9,+12,+15.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L49.</span> Series: 121,144,169,196,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 225</p>
+            <p><b>Explanation:</b> Squares of 11..15.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L50.</span> Two clocks set 9:00 AM. One gains 5 min/hr. After 12 hr difference?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 60 min</p>
+            <p><b>Explanation:</b> 5*12.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L51.</span> Six people sit round table; A opp B, C left of A. Who right of A?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> depends — typically the person opposite C&#x27;s partner</p>
+            <p><b>Explanation:</b> Setup question — answer: D (in standard set).</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L52.</span> In a row facing N: A is to right of B. Direction of B from A?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Left/West</p>
+            <p><b>Explanation:</b> Mirror.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L53.</span> Logical: If today Mon, day after 100 days?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Wed</p>
+            <p><b>Explanation:</b> 100 mod 7=2; Mon+2=Wed.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L54.</span> If 5 Jan 2024 Fri, then 5 Jan 2025?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Sun</p>
+            <p><b>Explanation:</b> Leap +2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L55.</span> Statement: Smoking causes cancer. Assumption: People want to avoid cancer?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Implicit</p>
+            <p><b>Explanation:</b> Underlying.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L56.</span> Cause-Effect: Floods in city. Effect: relief work?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Yes</p>
+            <p><b>Explanation:</b> Effect of cause.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L57.</span> Course of action: City has traffic. Action: build flyover?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Strong</p>
+            <p><b>Explanation:</b> Reasonable.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L58.</span> Data sufficiency: Find x. (1) x+y=10 (2) y=4</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Both needed</p>
+            <p><b>Explanation:</b> Combine.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L59.</span> Series Logic: 0,1,1,2,3,5,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8</p>
+            <p><b>Explanation:</b> Fibonacci.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L60.</span> Series: 2,6,12,20,30,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 42</p>
+            <p><b>Explanation:</b> n(n+1).</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L61.</span> Series: 1,3,7,15,31,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 63</p>
+            <p><b>Explanation:</b> *2+1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L62.</span> Code: if TODAY=20154125, then is mapping pos-based? T=20,O=15,D=4,A=1,Y=25. So MONDAY=</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 13151542125 → &#x27;1315154125&#x27;</p>
+            <p><b>Explanation:</b> Concatenate pos: 13-15-14-4-1-25.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L63.</span> Picking balls: bag has 5R,4B,3G. Min picks to ensure 1R?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8</p>
+            <p><b>Explanation:</b> Worst case pick all non-red 4+3=7, then 1 more.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L64.</span> Min picks for 2 same colour?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 4</p>
+            <p><b>Explanation:</b> Pigeonhole 3+1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L65.</span> If &#x27;+&#x27; means ÷, &#x27;-&#x27; means ×, &#x27;×&#x27; means -, &#x27;÷&#x27; means + : 16+4-2×3÷1</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 6</p>
+            <p><b>Explanation:</b> 16/4*2-3+1=8-3+1=6.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L66.</span> Cube: 4x4x4 painted all sides, cut into 64 cubes. How many no-paint?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8</p>
+            <p><b>Explanation:</b> (4-2)^3.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L67.</span> With 2 paint faces?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 24</p>
+            <p><b>Explanation:</b> 12*(n-2).</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L68.</span> With 3 paint faces?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8</p>
+            <p><b>Explanation:</b> 8 corners.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L69.</span> Find odd: 14,28,42,56,71</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 71</p>
+            <p><b>Explanation:</b> Not multiple of 14.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L70.</span> If A=2 B=4 C=6 ... &#x27;BAD&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 8 (2+1+4? mapping?) =2+(4)? actually B=4,A=2,D=8 → sum=14</p>
+            <p><b>Explanation:</b> Pos*2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L71.</span> Word coding: SCHOOL → THIPPM (each +1). What is COLLEGE?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> DPMMFHF</p>
+            <p><b>Explanation:</b> Each +1.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L72.</span> Reading: &#x27;Many startups fail due to poor planning.&#x27; Inference?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Planning is essential</p>
+            <p><b>Explanation:</b> Direct conclusion.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L73.</span> Reading: Author tone in &#x27;Brilliant invention&#x27;?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Positive</p>
+            <p><b>Explanation:</b> Positive adjective.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L74.</span> Para Jumble: P-Q-R-S; given fragments choose: P:He bought a car. Q:He earned money. R:He drove fast. S:He had accident. Order?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Q-P-R-S</p>
+            <p><b>Explanation:</b> Cause→sequence.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L75.</span> Choose error: &#x27;Each of the boys are present.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> are→is</p>
+            <p><b>Explanation:</b> Each is singular.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L76.</span> Choose error: &#x27;Neither John nor his friends is coming.&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> is→are</p>
+            <p><b>Explanation:</b> Verb agrees with nearer subject.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L77.</span> Synonym &#x27;Obstinate&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Stubborn</p>
+            <p><b>Explanation:</b> Similar.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L78.</span> Antonym &#x27;Transparent&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Opaque</p>
+            <p><b>Explanation:</b> Opposite.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L79.</span> Idiom &#x27;In hot water&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> In trouble</p>
+            <p><b>Explanation:</b> Difficulty.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L80.</span> Idiom &#x27;Beat around the bush&#x27;</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Avoid topic</p>
+            <p><b>Explanation:</b> Indirect.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L81.</span> Fill: He prevailed ___ his rival.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> over</p>
+            <p><b>Explanation:</b> Prevail over.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L82.</span> Fill: He confided ___ me.</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> in</p>
+            <p><b>Explanation:</b> Confide in.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L83.</span> Reading: &#x27;Climate change is accelerating.&#x27; Best title?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Climate Crisis</p>
+            <p><b>Explanation:</b> Theme.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L84.</span> Spelling: Choose correct</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Recommend</p>
+            <p><b>Explanation:</b> Single c, double m.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L85.</span> Spelling: Choose correct</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Necessary</p>
+            <p><b>Explanation:</b> One c, double s.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L86.</span> Direction: A walks 3 km E, turns left 4 km, then left 3 km. Distance from start?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 4 km</p>
+            <p><b>Explanation:</b> Net N=4.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L87.</span> Series A,D,I,P,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Y</p>
+            <p><b>Explanation:</b> +3,+5,+7,+9.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L88.</span> Series: 1,2,4,7,11,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 16</p>
+            <p><b>Explanation:</b> +1,+2,+3,+4,+5.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L89.</span> If &#x27;EAT&#x27; = 26 (5+1+20), &#x27;TEN&#x27;?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 34</p>
+            <p><b>Explanation:</b> 20+5+9.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L90.</span> Code: REVERSE → ESREVER</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Reverse string</p>
+            <p><b>Explanation:</b> Mirror.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L91.</span> Sitting arrangement: 5 sit in row, B between A&amp;C; D at end. Where is E?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Other end</p>
+            <p><b>Explanation:</b> By elimination.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L92.</span> Coding &#x27;GOOGLE&#x27; → letters mapped to position sum?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 7+15+15+7+12+5=61</p>
+            <p><b>Explanation:</b> Sum.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L93.</span> Logical: If A&gt;B, B&gt;C, C=D, then A?D</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> A&gt;D</p>
+            <p><b>Explanation:</b> Transitive.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L94.</span> Logical: If P=Q, Q≥R, R&gt;S, then P?S</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> P&gt;S</p>
+            <p><b>Explanation:</b> Combine.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L95.</span> Number series: 11,13,17,19,23,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 29</p>
+            <p><b>Explanation:</b> Primes.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L96.</span> Series: 16,8,4,2,1,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 0.5</p>
+            <p><b>Explanation:</b> /2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L97.</span> Series: 2,3,5,7,11,13,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 17</p>
+            <p><b>Explanation:</b> Primes.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L98.</span> Statement-conclusion: All metals conduct. Copper is metal. So copper conducts?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> True</p>
+            <p><b>Explanation:</b> Deductive.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L99.</span> If ALL CATS ARE DOGS and ALL DOGS BARK, do cats bark?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Yes</p>
+            <p><b>Explanation:</b> Transitive.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L100.</span> Picture series logic — visual rotation 90° each step. Next position?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 270°</p>
+            <p><b>Explanation:</b> Cumulative rotation.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L101.</span> Family: A&#x27;s mother is sister of B&#x27;s father. A is B&#x27;s?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> Cousin</p>
+            <p><b>Explanation:</b> Cousin relation.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L102.</span> Find next: Z,X,V,T,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> R</p>
+            <p><b>Explanation:</b> -2.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L103.</span> Find next: B,D,G,K,?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> P</p>
+            <p><b>Explanation:</b> +2,+3,+4,+5.</p>
+          </div>
+        </details>
+
+        <details class="qa">
+          <summary><span class="num">L104.</span> Find next in 1A, 2C, 3E, 4G, ?</summary>
+          <div class="qa-body">
+            <p><b>Answer:</b> 5I</p>
+            <p><b>Explanation:</b> Letters +2 each.</p>
+          </div>
+        </details>
+    </div>
+  </section>
+
+  <!-- DSA -->
+  <section id="dsa">
+    <div class="container">
+      <h2>💻 DSA Coding — 55+ with Java / C++ / JavaScript / Python</h2>
+      <p class="lead">Hand-picked problems frequently asked in TCS NQT coding round. Each comes with approach, full code in 4 languages, and complexity.</p>
+      
+        <details class="qa dsa">
+          <summary><span class="num">D1.</span> Reverse a string</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Reverse order of characters.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>String rev = new StringBuilder(s).reverse().toString();</code></pre><pre class="tab-pane" data-lang="cpp"><code>string rev(s.rbegin(), s.rend());</code></pre><pre class="tab-pane" data-lang="js"><code>const rev = s.split(&#x27;&#x27;).reverse().join(&#x27;&#x27;);</code></pre><pre class="tab-pane" data-lang="python"><code>rev = s[::-1]</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> Time O(n), Space O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D2.</span> Check palindrome string</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Compare s with reversed s.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>boolean p = s.equals(new StringBuilder(s).reverse().toString());</code></pre><pre class="tab-pane" data-lang="cpp"><code>bool p = equal(s.begin(), s.begin()+s.size()/2, s.rbegin());</code></pre><pre class="tab-pane" data-lang="js"><code>const p = s===s.split(&#x27;&#x27;).reverse().join(&#x27;&#x27;);</code></pre><pre class="tab-pane" data-lang="python"><code>p = s==s[::-1]</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D3.</span> Factorial of n</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> n! = n*(n-1)*...*1.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>long f=1; for(int i=1;i&lt;=n;i++) f*=i;</code></pre><pre class="tab-pane" data-lang="cpp"><code>long long f=1; for(int i=1;i&lt;=n;i++) f*=i;</code></pre><pre class="tab-pane" data-lang="js"><code>let f=1; for(let i=1;i&lt;=n;i++) f*=i;</code></pre><pre class="tab-pane" data-lang="python"><code>import math; f=math.factorial(n)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D4.</span> Fibonacci nth</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> F(n)=F(n-1)+F(n-2).</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int a=0,b=1; for(int i=0;i&lt;n;i++){int t=a+b;a=b;b=t;} // a is fib(n)</code></pre><pre class="tab-pane" data-lang="cpp"><code>int a=0,b=1; for(int i=0;i&lt;n;i++){int t=a+b;a=b;b=t;}</code></pre><pre class="tab-pane" data-lang="js"><code>let a=0,b=1; for(let i=0;i&lt;n;i++){[a,b]=[b,a+b]}</code></pre><pre class="tab-pane" data-lang="python"><code>a,b=0,1
+for _ in range(n): a,b=b,a+b</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D5.</span> Check prime</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Trial division up to √n.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>boolean p=n&gt;1; for(int i=2;i*i&lt;=n;i++) if(n%i==0){p=false;break;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>bool p=n&gt;1; for(int i=2;i*i&lt;=n;i++) if(n%i==0){p=false;break;}</code></pre><pre class="tab-pane" data-lang="js"><code>let p=n&gt;1; for(let i=2;i*i&lt;=n;i++) if(n%i===0){p=false;break;}</code></pre><pre class="tab-pane" data-lang="python"><code>p = n&gt;1 and all(n%i for i in range(2,int(n**0.5)+1))</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(√n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D6.</span> Sum of digits</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Repeatedly mod 10.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int s=0; while(n&gt;0){s+=n%10;n/=10;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int s=0; while(n){s+=n%10;n/=10;}</code></pre><pre class="tab-pane" data-lang="js"><code>let s=0; while(n){s+=n%10;n=Math.floor(n/10);}</code></pre><pre class="tab-pane" data-lang="python"><code>s=sum(int(d) for d in str(n))</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D7.</span> Reverse integer</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Pop last digit &amp; push.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int r=0; while(n&gt;0){r=r*10+n%10;n/=10;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int r=0; while(n){r=r*10+n%10;n/=10;}</code></pre><pre class="tab-pane" data-lang="js"><code>let r=0; while(n){r=r*10+n%10;n=Math.floor(n/10);}</code></pre><pre class="tab-pane" data-lang="python"><code>r=int(str(n)[::-1])</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D8.</span> Armstrong number (3 digits)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Sum of cubes of digits = n.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int s=0,t=n; while(t&gt;0){int d=t%10;s+=d*d*d;t/=10;} boolean a=(s==n);</code></pre><pre class="tab-pane" data-lang="cpp"><code>int s=0,t=n; while(t){int d=t%10;s+=d*d*d;t/=10;} bool a=(s==n);</code></pre><pre class="tab-pane" data-lang="js"><code>let s=0,t=n; while(t){let d=t%10;s+=d*d*d;t=Math.floor(t/10);} const a=s===n;</code></pre><pre class="tab-pane" data-lang="python"><code>a = sum(int(d)**3 for d in str(n))==n</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D9.</span> GCD of two numbers</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Euclidean algorithm.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int gcd(int a,int b){return b==0?a:gcd(b,a%b);}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int gcd(int a,int b){return b? gcd(b,a%b):a;}</code></pre><pre class="tab-pane" data-lang="js"><code>const gcd=(a,b)=&gt;b?gcd(b,a%b):a;</code></pre><pre class="tab-pane" data-lang="python"><code>import math; g=math.gcd(a,b)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(log min).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D10.</span> LCM of two numbers</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> a*b/gcd.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>long lcm=(long)a*b/gcd(a,b);</code></pre><pre class="tab-pane" data-lang="cpp"><code>long long lcm=(long long)a*b/__gcd(a,b);</code></pre><pre class="tab-pane" data-lang="js"><code>const lcm=a*b/gcd(a,b);</code></pre><pre class="tab-pane" data-lang="python"><code>import math; l=a*b//math.gcd(a,b)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(log).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D11.</span> Largest element in array</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Iterate keeping max.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int mx=a[0]; for(int x:a) mx=Math.max(mx,x);</code></pre><pre class="tab-pane" data-lang="cpp"><code>int mx=*max_element(a.begin(),a.end());</code></pre><pre class="tab-pane" data-lang="js"><code>const mx=Math.max(...a);</code></pre><pre class="tab-pane" data-lang="python"><code>mx=max(a)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D12.</span> Second largest</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Track largest &amp; second.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int f=Integer.MIN_VALUE,s=Integer.MIN_VALUE; for(int x:a){if(x&gt;f){s=f;f=x;}else if(x&gt;s&amp;&amp;x&lt;f)s=x;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int f=INT_MIN,s=INT_MIN; for(int x:a){if(x&gt;f){s=f;f=x;}else if(x&gt;s&amp;&amp;x&lt;f)s=x;}</code></pre><pre class="tab-pane" data-lang="js"><code>let f=-Infinity,s=-Infinity; for(const x of a){if(x&gt;f){s=f;f=x;}else if(x&gt;s&amp;&amp;x&lt;f)s=x;}</code></pre><pre class="tab-pane" data-lang="python"><code>f=s=float(&#x27;-inf&#x27;)
+for x in a:
+ if x&gt;f: s,f=f,x
+ elif x&gt;s and x&lt;f: s=x</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D13.</span> Reverse an array</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Two-pointer swap.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>for(int i=0,j=a.length-1;i&lt;j;i++,j--){int t=a[i];a[i]=a[j];a[j]=t;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>reverse(a.begin(),a.end());</code></pre><pre class="tab-pane" data-lang="js"><code>a.reverse();</code></pre><pre class="tab-pane" data-lang="python"><code>a.reverse()</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D14.</span> Sort array (ascending)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Built-in sort.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>Arrays.sort(a);</code></pre><pre class="tab-pane" data-lang="cpp"><code>sort(a.begin(),a.end());</code></pre><pre class="tab-pane" data-lang="js"><code>a.sort((x,y)=&gt;x-y);</code></pre><pre class="tab-pane" data-lang="python"><code>a.sort()</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D15.</span> Linear search</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Iterate compare.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int idx=-1; for(int i=0;i&lt;a.length;i++) if(a[i]==k){idx=i;break;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int idx=-1; for(int i=0;i&lt;a.size();i++) if(a[i]==k){idx=i;break;}</code></pre><pre class="tab-pane" data-lang="js"><code>const idx=a.indexOf(k);</code></pre><pre class="tab-pane" data-lang="python"><code>idx=a.index(k) if k in a else -1</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D16.</span> Binary search (sorted)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Halve range each step.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int lo=0,hi=a.length-1,idx=-1; while(lo&lt;=hi){int m=(lo+hi)/2; if(a[m]==k){idx=m;break;} else if(a[m]&lt;k) lo=m+1; else hi=m-1;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int lo=0,hi=a.size()-1,idx=-1; while(lo&lt;=hi){int m=(lo+hi)/2; if(a[m]==k){idx=m;break;} else if(a[m]&lt;k) lo=m+1; else hi=m-1;}</code></pre><pre class="tab-pane" data-lang="js"><code>let lo=0,hi=a.length-1,idx=-1; while(lo&lt;=hi){const m=(lo+hi)&gt;&gt;1; if(a[m]===k){idx=m;break;} else if(a[m]&lt;k) lo=m+1; else hi=m-1;}</code></pre><pre class="tab-pane" data-lang="python"><code>import bisect; i=bisect.bisect_left(a,k); idx=i if i&lt;len(a) and a[i]==k else -1</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D17.</span> Count vowels in string</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Iterate &amp; check membership.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int c=0; for(char ch:s.toLowerCase().toCharArray()) if(&quot;aeiou&quot;.indexOf(ch)&gt;=0) c++;</code></pre><pre class="tab-pane" data-lang="cpp"><code>int c=0; for(char ch:s) if(string(&quot;aeiouAEIOU&quot;).find(ch)!=string::npos) c++;</code></pre><pre class="tab-pane" data-lang="js"><code>const c=(s.match(/[aeiou]/gi)||[]).length;</code></pre><pre class="tab-pane" data-lang="python"><code>c=sum(1 for ch in s.lower() if ch in &#x27;aeiou&#x27;)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D18.</span> Check anagram</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Sort &amp; compare or count.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>char[] x=a.toCharArray(),y=b.toCharArray(); Arrays.sort(x); Arrays.sort(y); boolean an=Arrays.equals(x,y);</code></pre><pre class="tab-pane" data-lang="cpp"><code>string x=a,y=b; sort(x.begin(),x.end()); sort(y.begin(),y.end()); bool an=x==y;</code></pre><pre class="tab-pane" data-lang="js"><code>const an=[...a].sort().join(&#x27;&#x27;)===[...b].sort().join(&#x27;&#x27;);</code></pre><pre class="tab-pane" data-lang="python"><code>an = sorted(a)==sorted(b)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D19.</span> Remove duplicates (sorted array)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Two-pointer.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int j=0; for(int i=0;i&lt;a.length;i++) if(i==0||a[i]!=a[i-1]) a[j++]=a[i];</code></pre><pre class="tab-pane" data-lang="cpp"><code>auto it=unique(a.begin(),a.end()); a.erase(it,a.end());</code></pre><pre class="tab-pane" data-lang="js"><code>const u=[...new Set(a)];</code></pre><pre class="tab-pane" data-lang="python"><code>u=list(dict.fromkeys(a))</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D20.</span> Find missing number 1..n</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Sum formula.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int s=n*(n+1)/2; for(int x:a) s-=x;</code></pre><pre class="tab-pane" data-lang="cpp"><code>int s=n*(n+1)/2; for(int x:a) s-=x;</code></pre><pre class="tab-pane" data-lang="js"><code>let s=n*(n+1)/2; for(const x of a) s-=x;</code></pre><pre class="tab-pane" data-lang="python"><code>missing = n*(n+1)//2 - sum(a)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D21.</span> Two Sum (return indices)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Hash map.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>Map&lt;Integer,Integer&gt; m=new HashMap&lt;&gt;(); for(int i=0;i&lt;a.length;i++){int c=t-a[i]; if(m.containsKey(c)) return new int[]{m.get(c),i}; m.put(a[i],i);}</code></pre><pre class="tab-pane" data-lang="cpp"><code>unordered_map&lt;int,int&gt; m; for(int i=0;i&lt;a.size();i++){int c=t-a[i]; if(m.count(c)) return {m[c],i}; m[a[i]]=i;}</code></pre><pre class="tab-pane" data-lang="js"><code>const m=new Map(); for(let i=0;i&lt;a.length;i++){const c=t-a[i]; if(m.has(c)) return [m.get(c),i]; m.set(a[i],i);}</code></pre><pre class="tab-pane" data-lang="python"><code>m={}
+for i,x in enumerate(a):
+ if t-x in m: ans=[m[t-x],i]; break
+ m[x]=i</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D22.</span> Kadane&#x27;s max subarray sum</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Running max.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int s=0,best=a[0]; for(int x:a){s=Math.max(x,s+x); best=Math.max(best,s);}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int s=0,best=a[0]; for(int x:a){s=max(x,s+x); best=max(best,s);}</code></pre><pre class="tab-pane" data-lang="js"><code>let s=0,best=a[0]; for(const x of a){s=Math.max(x,s+x); best=Math.max(best,s);}</code></pre><pre class="tab-pane" data-lang="python"><code>s=best=a[0]
+for x in a[1:]: s=max(x,s+x); best=max(best,s)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D23.</span> Move zeros to end</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Two pointer.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int j=0; for(int i=0;i&lt;a.length;i++) if(a[i]!=0) a[j++]=a[i]; while(j&lt;a.length) a[j++]=0;</code></pre><pre class="tab-pane" data-lang="cpp"><code>int j=0; for(int i=0;i&lt;a.size();i++) if(a[i]) a[j++]=a[i]; while(j&lt;a.size()) a[j++]=0;</code></pre><pre class="tab-pane" data-lang="js"><code>let j=0; for(let i=0;i&lt;a.length;i++) if(a[i]) a[j++]=a[i]; while(j&lt;a.length) a[j++]=0;</code></pre><pre class="tab-pane" data-lang="python"><code>a[:] = [x for x in a if x!=0] + [0]*a.count(0)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D24.</span> Rotate array right by k</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Reverse trick.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>k%=a.length; reverse(a,0,a.length-1); reverse(a,0,k-1); reverse(a,k,a.length-1);</code></pre><pre class="tab-pane" data-lang="cpp"><code>k%=a.size(); reverse(a.begin(),a.end()); reverse(a.begin(),a.begin()+k); reverse(a.begin()+k,a.end());</code></pre><pre class="tab-pane" data-lang="js"><code>k%=a.length; a.unshift(...a.splice(-k));</code></pre><pre class="tab-pane" data-lang="python"><code>k%=len(a); a[:]=a[-k:]+a[:-k]</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D25.</span> Merge two sorted arrays</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Two pointers.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int i=0,j=0,k=0; while(i&lt;a.length&amp;&amp;j&lt;b.length) c[k++]= a[i]&lt;b[j]? a[i++]:b[j++]; while(i&lt;a.length) c[k++]=a[i++]; while(j&lt;b.length) c[k++]=b[j++];</code></pre><pre class="tab-pane" data-lang="cpp"><code>vector&lt;int&gt; c; merge(a.begin(),a.end(),b.begin(),b.end(),back_inserter(c));</code></pre><pre class="tab-pane" data-lang="js"><code>const c=[...a,...b].sort((x,y)=&gt;x-y);</code></pre><pre class="tab-pane" data-lang="python"><code>import heapq; c=list(heapq.merge(a,b))</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n+m).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D26.</span> First non-repeating character</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Count chars then find.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int[] f=new int[256]; for(char c:s.toCharArray()) f[c]++; char ans=&#x27; &#x27;; for(char c:s.toCharArray()) if(f[c]==1){ans=c;break;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int f[256]={0}; for(char c:s) f[c]++; char ans=&#x27; &#x27;; for(char c:s) if(f[c]==1){ans=c;break;}</code></pre><pre class="tab-pane" data-lang="js"><code>const f={}; for(const c of s) f[c]=(f[c]||0)+1; const ans=[...s].find(c=&gt;f[c]===1);</code></pre><pre class="tab-pane" data-lang="python"><code>from collections import Counter; f=Counter(s); ans=next((c for c in s if f[c]==1),None)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D27.</span> Check balanced parentheses</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Stack.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>Deque&lt;Character&gt; st=new ArrayDeque&lt;&gt;(); for(char c:s.toCharArray()){ if(c==&#x27;(&#x27;||c==&#x27;[&#x27;||c==&#x27;{&#x27;) st.push(c); else { if(st.isEmpty()) return false; char t=st.pop(); if(!((t==&#x27;(&#x27;&amp;&amp;c==&#x27;)&#x27;)||(t==&#x27;[&#x27;&amp;&amp;c==&#x27;]&#x27;)||(t==&#x27;{&#x27;&amp;&amp;c==&#x27;}&#x27;))) return false;}} return st.isEmpty();</code></pre><pre class="tab-pane" data-lang="cpp"><code>stack&lt;char&gt; st; for(char c:s){if(c==&#x27;(&#x27;||c==&#x27;[&#x27;||c==&#x27;{&#x27;) st.push(c); else{if(st.empty()) return false; char t=st.top();st.pop(); if(!((t==&#x27;(&#x27;&amp;&amp;c==&#x27;)&#x27;)||(t==&#x27;[&#x27;&amp;&amp;c==&#x27;]&#x27;)||(t==&#x27;{&#x27;&amp;&amp;c==&#x27;}&#x27;))) return false;}} return st.empty();</code></pre><pre class="tab-pane" data-lang="js"><code>const st=[],m={&#x27;)&#x27;:&#x27;(&#x27;,&#x27;]&#x27;:&#x27;[&#x27;,&#x27;}&#x27;:&#x27;{&#x27;}; for(const c of s){if(&#x27;([{&#x27;.includes(c)) st.push(c); else if(st.pop()!==m[c]) return false;} return !st.length;</code></pre><pre class="tab-pane" data-lang="python"><code>st=[]; m={&#x27;)&#x27;:&#x27;(&#x27;,&#x27;]&#x27;:&#x27;[&#x27;,&#x27;}&#x27;:&#x27;{&#x27;}
+for c in s:
+ if c in &#x27;([{&#x27;: st.append(c)
+ elif not st or st.pop()!=m[c]: ok=False; break
+else: ok=not st</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D28.</span> Implement Stack using array</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Top pointer.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int[] st=new int[1000]; int top=-1; void push(int x){st[++top]=x;} int pop(){return st[top--];}</code></pre><pre class="tab-pane" data-lang="cpp"><code>stack&lt;int&gt; st; st.push(x); st.pop();</code></pre><pre class="tab-pane" data-lang="js"><code>const st=[]; st.push(x); st.pop();</code></pre><pre class="tab-pane" data-lang="python"><code>st=[]; st.append(x); st.pop()</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(1) ops.</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D29.</span> Implement Queue (FIFO)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Deque or list.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>Queue&lt;Integer&gt; q=new LinkedList&lt;&gt;(); q.offer(x); int v=q.poll();</code></pre><pre class="tab-pane" data-lang="cpp"><code>queue&lt;int&gt; q; q.push(x); q.pop();</code></pre><pre class="tab-pane" data-lang="js"><code>const q=[]; q.push(x); const v=q.shift();</code></pre><pre class="tab-pane" data-lang="python"><code>from collections import deque; q=deque(); q.append(x); v=q.popleft()</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(1).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D30.</span> Singly Linked List reverse</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Iterative pointer flip.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>Node prev=null,cur=head; while(cur!=null){Node nx=cur.next; cur.next=prev; prev=cur; cur=nx;} head=prev;</code></pre><pre class="tab-pane" data-lang="cpp"><code>Node* prev=nullptr,*cur=head; while(cur){Node* nx=cur-&gt;next; cur-&gt;next=prev; prev=cur; cur=nx;} head=prev;</code></pre><pre class="tab-pane" data-lang="js"><code>let prev=null,cur=head; while(cur){const nx=cur.next; cur.next=prev; prev=cur; cur=nx;} head=prev;</code></pre><pre class="tab-pane" data-lang="python"><code>prev=None; cur=head
+while cur: nx=cur.next; cur.next=prev; prev=cur; cur=nx
+head=prev</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D31.</span> Detect cycle in Linked List</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Floyd&#x27;s tortoise &amp; hare.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>Node s=head,f=head; while(f!=null&amp;&amp;f.next!=null){s=s.next;f=f.next.next; if(s==f) return true;} return false;</code></pre><pre class="tab-pane" data-lang="cpp"><code>Node* s=head,*f=head; while(f&amp;&amp;f-&gt;next){s=s-&gt;next;f=f-&gt;next-&gt;next; if(s==f) return true;} return false;</code></pre><pre class="tab-pane" data-lang="js"><code>let s=head,f=head; while(f&amp;&amp;f.next){s=s.next;f=f.next.next; if(s===f) return true;} return false;</code></pre><pre class="tab-pane" data-lang="python"><code>s=f=head
+while f and f.next:
+ s=s.next; f=f.next.next
+ if s==f: return True
+return False</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D32.</span> Find middle of Linked List</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Slow/fast pointer.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>Node s=head,f=head; while(f!=null&amp;&amp;f.next!=null){s=s.next;f=f.next.next;} // s is middle</code></pre><pre class="tab-pane" data-lang="cpp"><code>Node* s=head,*f=head; while(f&amp;&amp;f-&gt;next){s=s-&gt;next;f=f-&gt;next-&gt;next;}</code></pre><pre class="tab-pane" data-lang="js"><code>let s=head,f=head; while(f&amp;&amp;f.next){s=s.next;f=f.next.next;}</code></pre><pre class="tab-pane" data-lang="python"><code>s=f=head
+while f and f.next: s=s.next; f=f.next.next</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D33.</span> Binary tree inorder traversal</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Left-Root-Right (recursion).</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>void in(Node n){ if(n==null)return; in(n.left); System.out.print(n.val); in(n.right);}</code></pre><pre class="tab-pane" data-lang="cpp"><code>void in(Node* n){ if(!n) return; in(n-&gt;left); cout&lt;&lt;n-&gt;val; in(n-&gt;right);}</code></pre><pre class="tab-pane" data-lang="js"><code>function in(n){ if(!n) return; in(n.left); console.log(n.val); in(n.right);}</code></pre><pre class="tab-pane" data-lang="python"><code>def ino(n):
+ if not n: return
+ ino(n.left); print(n.val); ino(n.right)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D34.</span> BFS of tree (level order)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Queue.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>Queue&lt;Node&gt; q=new LinkedList&lt;&gt;(); q.add(root); while(!q.isEmpty()){Node n=q.poll(); print(n.val); if(n.left!=null) q.add(n.left); if(n.right!=null) q.add(n.right);}</code></pre><pre class="tab-pane" data-lang="cpp"><code>queue&lt;Node*&gt; q; q.push(root); while(!q.empty()){auto n=q.front();q.pop(); cout&lt;&lt;n-&gt;val; if(n-&gt;left) q.push(n-&gt;left); if(n-&gt;right) q.push(n-&gt;right);}</code></pre><pre class="tab-pane" data-lang="js"><code>const q=[root]; while(q.length){const n=q.shift(); console.log(n.val); if(n.left) q.push(n.left); if(n.right) q.push(n.right);}</code></pre><pre class="tab-pane" data-lang="python"><code>from collections import deque
+q=deque([root])
+while q:
+ n=q.popleft(); print(n.val)
+ if n.left: q.append(n.left)
+ if n.right: q.append(n.right)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D35.</span> Height of binary tree</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> 1+max(left,right).</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int h(Node n){return n==null?0:1+Math.max(h(n.left),h(n.right));}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int h(Node* n){return !n?0:1+max(h(n-&gt;left),h(n-&gt;right));}</code></pre><pre class="tab-pane" data-lang="js"><code>const h=n=&gt;!n?0:1+Math.max(h(n.left),h(n.right));</code></pre><pre class="tab-pane" data-lang="python"><code>def h(n): return 0 if not n else 1+max(h(n.left),h(n.right))</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D36.</span> Check BST</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Inorder must be sorted (use range).</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>boolean v(Node n,long lo,long hi){ if(n==null) return true; if(n.val&lt;=lo||n.val&gt;=hi) return false; return v(n.left,lo,n.val)&amp;&amp;v(n.right,n.val,hi);}</code></pre><pre class="tab-pane" data-lang="cpp"><code>bool v(Node* n,long lo,long hi){if(!n) return true; if(n-&gt;val&lt;=lo||n-&gt;val&gt;=hi) return false; return v(n-&gt;left,lo,n-&gt;val)&amp;&amp;v(n-&gt;right,n-&gt;val,hi);}</code></pre><pre class="tab-pane" data-lang="js"><code>const v=(n,lo,hi)=&gt;!n||(n.val&gt;lo&amp;&amp;n.val&lt;hi&amp;&amp;v(n.left,lo,n.val)&amp;&amp;v(n.right,n.val,hi));</code></pre><pre class="tab-pane" data-lang="python"><code>def v(n,lo=float(&#x27;-inf&#x27;),hi=float(&#x27;inf&#x27;)):
+ return not n or (lo&lt;n.val&lt;hi and v(n.left,lo,n.val) and v(n.right,n.val,hi))</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D37.</span> Bubble Sort</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Adjacent swaps.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>for(int i=0;i&lt;n-1;i++) for(int j=0;j&lt;n-1-i;j++) if(a[j]&gt;a[j+1]){int t=a[j];a[j]=a[j+1];a[j+1]=t;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>for(int i=0;i&lt;n-1;i++) for(int j=0;j&lt;n-1-i;j++) if(a[j]&gt;a[j+1]) swap(a[j],a[j+1]);</code></pre><pre class="tab-pane" data-lang="js"><code>for(let i=0;i&lt;n-1;i++) for(let j=0;j&lt;n-1-i;j++) if(a[j]&gt;a[j+1]) [a[j],a[j+1]]=[a[j+1],a[j]];</code></pre><pre class="tab-pane" data-lang="python"><code>for i in range(n-1):
+ for j in range(n-1-i):
+  if a[j]&gt;a[j+1]: a[j],a[j+1]=a[j+1],a[j]</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n²).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D38.</span> Selection Sort</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Pick min, swap.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>for(int i=0;i&lt;n;i++){int mi=i; for(int j=i+1;j&lt;n;j++) if(a[j]&lt;a[mi]) mi=j; int t=a[i];a[i]=a[mi];a[mi]=t;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>for(int i=0;i&lt;n;i++){int mi=i; for(int j=i+1;j&lt;n;j++) if(a[j]&lt;a[mi]) mi=j; swap(a[i],a[mi]);}</code></pre><pre class="tab-pane" data-lang="js"><code>for(let i=0;i&lt;n;i++){let mi=i; for(let j=i+1;j&lt;n;j++) if(a[j]&lt;a[mi]) mi=j; [a[i],a[mi]]=[a[mi],a[i]];}</code></pre><pre class="tab-pane" data-lang="python"><code>for i in range(n):
+ mi=min(range(i,n), key=lambda k:a[k])
+ a[i],a[mi]=a[mi],a[i]</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n²).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D39.</span> Insertion Sort</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Insert into sorted prefix.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>for(int i=1;i&lt;n;i++){int x=a[i],j=i-1; while(j&gt;=0&amp;&amp;a[j]&gt;x){a[j+1]=a[j];j--;} a[j+1]=x;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>for(int i=1;i&lt;n;i++){int x=a[i],j=i-1; while(j&gt;=0&amp;&amp;a[j]&gt;x){a[j+1]=a[j];j--;} a[j+1]=x;}</code></pre><pre class="tab-pane" data-lang="js"><code>for(let i=1;i&lt;n;i++){const x=a[i]; let j=i-1; while(j&gt;=0&amp;&amp;a[j]&gt;x){a[j+1]=a[j];j--;} a[j+1]=x;}</code></pre><pre class="tab-pane" data-lang="python"><code>for i in range(1,n):
+ x=a[i]; j=i-1
+ while j&gt;=0 and a[j]&gt;x: a[j+1]=a[j]; j-=1
+ a[j+1]=x</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n²).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D40.</span> Merge Sort</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Divide &amp; merge.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>// merge sort: split, recurse, merge two halves</code></pre><pre class="tab-pane" data-lang="cpp"><code>void ms(vector&lt;int&gt;&amp; a,int l,int r){if(l&gt;=r) return; int m=(l+r)/2; ms(a,l,m); ms(a,m+1,r); inplace_merge(a.begin()+l,a.begin()+m+1,a.begin()+r+1);}</code></pre><pre class="tab-pane" data-lang="js"><code>const ms=a=&gt;a.length&lt;2?a:(()=&gt;{const m=a.length&gt;&gt;1, L=ms(a.slice(0,m)), R=ms(a.slice(m)), out=[]; while(L.length&amp;&amp;R.length) out.push(L[0]&lt;R[0]?L.shift():R.shift()); return [...out,...L,...R];})();</code></pre><pre class="tab-pane" data-lang="python"><code>def ms(a):
+ if len(a)&lt;2: return a
+ m=len(a)//2; L=ms(a[:m]); R=ms(a[m:])
+ out=[]
+ while L and R: out.append(L.pop(0) if L[0]&lt;R[0] else R.pop(0))
+ return out+L+R</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D41.</span> Quick Sort</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Partition around pivot.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>void qs(int[] a,int l,int r){ if(l&lt;r){int p=a[r],i=l-1; for(int j=l;j&lt;r;j++) if(a[j]&lt;=p){i++;int t=a[i];a[i]=a[j];a[j]=t;} int t=a[i+1];a[i+1]=a[r];a[r]=t; qs(a,l,i); qs(a,i+2,r);}}</code></pre><pre class="tab-pane" data-lang="cpp"><code>void qs(vector&lt;int&gt;&amp; a,int l,int r){ if(l&lt;r){int p=a[r],i=l-1; for(int j=l;j&lt;r;j++) if(a[j]&lt;=p) swap(a[++i],a[j]); swap(a[i+1],a[r]); qs(a,l,i); qs(a,i+2,r);}}</code></pre><pre class="tab-pane" data-lang="js"><code>const qs=a=&gt;a.length&lt;2?a:[...qs(a.slice(1).filter(x=&gt;x&lt;=a[0])), a[0], ...qs(a.slice(1).filter(x=&gt;x&gt;a[0]))];</code></pre><pre class="tab-pane" data-lang="python"><code>def qs(a): return a if len(a)&lt;2 else qs([x for x in a[1:] if x&lt;=a[0]])+[a[0]]+qs([x for x in a[1:] if x&gt;a[0]])</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> Avg O(n log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D42.</span> Power x^n</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Fast exponentiation.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>long p(long x,int n){ long r=1; while(n&gt;0){if((n&amp;1)==1) r*=x; x*=x; n&gt;&gt;=1;} return r;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>long long p(long long x,int n){ long long r=1; while(n){if(n&amp;1) r*=x; x*=x; n&gt;&gt;=1;} return r;}</code></pre><pre class="tab-pane" data-lang="js"><code>let r=1; while(n){if(n&amp;1) r*=x; x*=x; n=n&gt;&gt;&gt;1;}</code></pre><pre class="tab-pane" data-lang="python"><code>r=pow(x,n)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D43.</span> Climbing stairs (Fibonacci)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> f(n)=f(n-1)+f(n-2).</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int a=1,b=1; for(int i=2;i&lt;=n;i++){int c=a+b;a=b;b=c;} // b=ways</code></pre><pre class="tab-pane" data-lang="cpp"><code>int a=1,b=1; for(int i=2;i&lt;=n;i++){int c=a+b;a=b;b=c;}</code></pre><pre class="tab-pane" data-lang="js"><code>let a=1,b=1; for(let i=2;i&lt;=n;i++) [a,b]=[b,a+b];</code></pre><pre class="tab-pane" data-lang="python"><code>a=b=1
+for _ in range(2,n+1): a,b=b,a+b</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D44.</span> Longest Common Subsequence (DP)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> 2D DP table.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int[][] dp=new int[n+1][m+1]; for(int i=1;i&lt;=n;i++) for(int j=1;j&lt;=m;j++) dp[i][j]= a.charAt(i-1)==b.charAt(j-1)? dp[i-1][j-1]+1: Math.max(dp[i-1][j],dp[i][j-1]);</code></pre><pre class="tab-pane" data-lang="cpp"><code>vector&lt;vector&lt;int&gt;&gt; dp(n+1,vector&lt;int&gt;(m+1,0)); for(int i=1;i&lt;=n;i++) for(int j=1;j&lt;=m;j++) dp[i][j]=a[i-1]==b[j-1]?dp[i-1][j-1]+1:max(dp[i-1][j],dp[i][j-1]);</code></pre><pre class="tab-pane" data-lang="js"><code>const dp=Array.from({length:n+1},()=&gt;Array(m+1).fill(0)); for(let i=1;i&lt;=n;i++) for(let j=1;j&lt;=m;j++) dp[i][j]=a[i-1]===b[j-1]?dp[i-1][j-1]+1:Math.max(dp[i-1][j],dp[i][j-1]);</code></pre><pre class="tab-pane" data-lang="python"><code>dp=[[0]*(m+1) for _ in range(n+1)]
+for i in range(1,n+1):
+ for j in range(1,m+1):
+  dp[i][j]= dp[i-1][j-1]+1 if a[i-1]==b[j-1] else max(dp[i-1][j],dp[i][j-1])</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(nm).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D45.</span> 0/1 Knapsack DP</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Choose or skip.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int[][] dp=new int[n+1][W+1]; for(int i=1;i&lt;=n;i++) for(int w=0;w&lt;=W;w++) dp[i][w]= w&gt;=wt[i-1]? Math.max(dp[i-1][w], dp[i-1][w-wt[i-1]]+val[i-1]): dp[i-1][w];</code></pre><pre class="tab-pane" data-lang="cpp"><code>vector&lt;vector&lt;int&gt;&gt; dp(n+1,vector&lt;int&gt;(W+1,0)); for(int i=1;i&lt;=n;i++) for(int w=0;w&lt;=W;w++) dp[i][w]= w&gt;=wt[i-1]? max(dp[i-1][w],dp[i-1][w-wt[i-1]]+val[i-1]): dp[i-1][w];</code></pre><pre class="tab-pane" data-lang="js"><code>const dp=Array.from({length:n+1},()=&gt;Array(W+1).fill(0)); for(let i=1;i&lt;=n;i++) for(let w=0;w&lt;=W;w++) dp[i][w]= w&gt;=wt[i-1]? Math.max(dp[i-1][w],dp[i-1][w-wt[i-1]]+val[i-1]): dp[i-1][w];</code></pre><pre class="tab-pane" data-lang="python"><code>dp=[[0]*(W+1) for _ in range(n+1)]
+for i in range(1,n+1):
+ for w in range(W+1):
+  dp[i][w]= max(dp[i-1][w], dp[i-1][w-wt[i-1]]+val[i-1]) if w&gt;=wt[i-1] else dp[i-1][w]</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(nW).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D46.</span> Coin change (min coins)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> DP over amounts.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int[] dp=new int[amt+1]; Arrays.fill(dp,amt+1); dp[0]=0; for(int i=1;i&lt;=amt;i++) for(int c:coins) if(c&lt;=i) dp[i]=Math.min(dp[i],dp[i-c]+1);</code></pre><pre class="tab-pane" data-lang="cpp"><code>vector&lt;int&gt; dp(amt+1,amt+1); dp[0]=0; for(int i=1;i&lt;=amt;i++) for(int c:coins) if(c&lt;=i) dp[i]=min(dp[i],dp[i-c]+1);</code></pre><pre class="tab-pane" data-lang="js"><code>const dp=Array(amt+1).fill(amt+1); dp[0]=0; for(let i=1;i&lt;=amt;i++) for(const c of coins) if(c&lt;=i) dp[i]=Math.min(dp[i],dp[i-c]+1);</code></pre><pre class="tab-pane" data-lang="python"><code>dp=[amt+1]*(amt+1); dp[0]=0
+for i in range(1,amt+1):
+ for c in coins:
+  if c&lt;=i: dp[i]=min(dp[i],dp[i-c]+1)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(amt*n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D47.</span> Check power of 2</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> n &amp; (n-1) == 0.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>boolean p = n&gt;0 &amp;&amp; (n &amp; (n-1))==0;</code></pre><pre class="tab-pane" data-lang="cpp"><code>bool p = n&gt;0 &amp;&amp; (n &amp; (n-1))==0;</code></pre><pre class="tab-pane" data-lang="js"><code>const p = n&gt;0 &amp;&amp; (n &amp; (n-1))===0;</code></pre><pre class="tab-pane" data-lang="python"><code>p = n&gt;0 and (n &amp; (n-1))==0</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(1).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D48.</span> Count set bits</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Brian Kernighan trick.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>int c=0; while(n&gt;0){n&amp;=(n-1); c++;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>int c=__builtin_popcount(n);</code></pre><pre class="tab-pane" data-lang="js"><code>let c=0; while(n){n&amp;=(n-1); c++;}</code></pre><pre class="tab-pane" data-lang="python"><code>c = bin(n).count(&#x27;1&#x27;)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(set bits).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D49.</span> Swap two numbers without temp</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> XOR trick.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>a=a^b; b=a^b; a=a^b;</code></pre><pre class="tab-pane" data-lang="cpp"><code>a^=b; b^=a; a^=b;</code></pre><pre class="tab-pane" data-lang="js"><code>[a,b]=[b,a];</code></pre><pre class="tab-pane" data-lang="python"><code>a,b=b,a</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(1).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D50.</span> String compression (e.g. aabbb→a2b3)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Run-length encoding.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>StringBuilder sb=new StringBuilder(); int i=0; while(i&lt;s.length()){int j=i; while(j&lt;s.length()&amp;&amp;s.charAt(j)==s.charAt(i)) j++; sb.append(s.charAt(i)).append(j-i); i=j;}</code></pre><pre class="tab-pane" data-lang="cpp"><code>string r; int i=0; while(i&lt;s.size()){int j=i; while(j&lt;s.size()&amp;&amp;s[j]==s[i]) j++; r+=s[i]+to_string(j-i); i=j;}</code></pre><pre class="tab-pane" data-lang="js"><code>let r=&#x27;&#x27;,i=0; while(i&lt;s.length){let j=i; while(j&lt;s.length&amp;&amp;s[j]===s[i]) j++; r+=s[i]+(j-i); i=j;}</code></pre><pre class="tab-pane" data-lang="python"><code>from itertools import groupby; r=&#x27;&#x27;.join(c+str(len(list(g))) for c,g in groupby(s))</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D51.</span> Pattern: print right-angled triangle of stars (n rows)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Nested loops.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>for(int i=1;i&lt;=n;i++){for(int j=0;j&lt;i;j++) System.out.print(&#x27;*&#x27;); System.out.println();}</code></pre><pre class="tab-pane" data-lang="cpp"><code>for(int i=1;i&lt;=n;i++){for(int j=0;j&lt;i;j++) cout&lt;&lt;&#x27;*&#x27;; cout&lt;&lt;&#x27;\n&#x27;;}</code></pre><pre class="tab-pane" data-lang="js"><code>for(let i=1;i&lt;=n;i++) console.log(&#x27;*&#x27;.repeat(i));</code></pre><pre class="tab-pane" data-lang="python"><code>for i in range(1,n+1): print(&#x27;*&#x27;*i)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n²).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D52.</span> Print Pascal&#x27;s triangle (n rows)</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Build row by row.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>for(int i=0;i&lt;n;i++){int v=1; for(int j=0;j&lt;=i;j++){System.out.print(v+&quot; &quot;); v=v*(i-j)/(j+1);} System.out.println();}</code></pre><pre class="tab-pane" data-lang="cpp"><code>for(int i=0;i&lt;n;i++){int v=1; for(int j=0;j&lt;=i;j++){cout&lt;&lt;v&lt;&lt;&#x27; &#x27;; v=v*(i-j)/(j+1);} cout&lt;&lt;&#x27;\n&#x27;;}</code></pre><pre class="tab-pane" data-lang="js"><code>for(let i=0;i&lt;n;i++){let v=1,row=[]; for(let j=0;j&lt;=i;j++){row.push(v); v=v*(i-j)/(j+1);} console.log(row.join(&#x27; &#x27;));}</code></pre><pre class="tab-pane" data-lang="python"><code>row=[1]
+for i in range(n): print(*row); row=[1]+[row[j]+row[j+1] for j in range(len(row)-1)]+[1]</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n²).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D53.</span> Check leap year</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Standard rule.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>boolean L = (y%4==0 &amp;&amp; y%100!=0) || y%400==0;</code></pre><pre class="tab-pane" data-lang="cpp"><code>bool L = (y%4==0 &amp;&amp; y%100!=0) || y%400==0;</code></pre><pre class="tab-pane" data-lang="js"><code>const L = (y%4===0 &amp;&amp; y%100!==0) || y%400===0;</code></pre><pre class="tab-pane" data-lang="python"><code>import calendar; L=calendar.isleap(y)</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(1).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D54.</span> Convert decimal to binary</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Repeated division by 2.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>String b=Integer.toBinaryString(n);</code></pre><pre class="tab-pane" data-lang="cpp"><code>string b=bitset&lt;32&gt;(n).to_string();</code></pre><pre class="tab-pane" data-lang="js"><code>const b=n.toString(2);</code></pre><pre class="tab-pane" data-lang="python"><code>b=bin(n)[2:]</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(log n).</p>
+          </div>
+        </details>
+
+        <details class="qa dsa">
+          <summary><span class="num">D55.</span> Sieve of Eratosthenes</summary>
+          <div class="qa-body">
+            <p><b>Approach:</b> Mark non-primes.</p>
+            <div class="tabs">
+              <div class="tab-btns"><button class="tab-btn" data-lang="java">JAVA</button><button class="tab-btn" data-lang="cpp">CPP</button><button class="tab-btn" data-lang="js">JS</button><button class="tab-btn" data-lang="python">PYTHON</button></div>
+              <div class="tab-panes"><pre class="tab-pane" data-lang="java"><code>boolean[] p=new boolean[N+1]; Arrays.fill(p,true); p[0]=p[1]=false; for(int i=2;i*i&lt;=N;i++) if(p[i]) for(int j=i*i;j&lt;=N;j+=i) p[j]=false;</code></pre><pre class="tab-pane" data-lang="cpp"><code>vector&lt;bool&gt; p(N+1,true); p[0]=p[1]=false; for(int i=2;i*i&lt;=N;i++) if(p[i]) for(int j=i*i;j&lt;=N;j+=i) p[j]=false;</code></pre><pre class="tab-pane" data-lang="js"><code>const p=Array(N+1).fill(true); p[0]=p[1]=false; for(let i=2;i*i&lt;=N;i++) if(p[i]) for(let j=i*i;j&lt;=N;j+=i) p[j]=false;</code></pre><pre class="tab-pane" data-lang="python"><code>p=[True]*(N+1); p[0]=p[1]=False
+for i in range(2,int(N**0.5)+1):
+ if p[i]:
+  for j in range(i*i,N+1,i): p[j]=False</code></pre></div>
+            </div>
+            <p class="meta"><b>Complexity:</b> O(n log log n).</p>
+          </div>
+        </details>
+    </div>
+  </section>
+
+  <!-- TRAINER -->
+  <section id="trainer">
+    <div class="container">
+      <h2>👨‍🏫 Your Trainer</h2>
+      <p class="lead">Personal guidance, 1:1 doubt clearing, and last-minute strategy — directly over WhatsApp.</p>
+      <div class="trainer">
+        <div class="avatar">RS</div>
+        <div>
+          <h3>Trainer — Ram Sir (Ramgopal Prajapati) </h3>
+          <p>3+ years guiding freshers into TCS / Wipro / Infosys / Accenture. Specialises in last-minute crash plans, mock test reviews, and coding round strategy.</p>
+          <div class="chips">
+            <span class="chip">Aptitude</span><span class="chip">Verbal</span><span class="chip">Reasoning</span><span class="chip">DSA</span><span class="chip">Mock Tests</span><span class="chip">Interview</span>
+          </div>
+          <a class="wa-big" href="https://wa.me/919753528324?text=Hi%20Sir,%20I%20want%20TCS%20NQT%20personal%20guidance" target="_blank" rel="noopener">
+            <span class="icon">💬</span>
+            <span>WhatsApp: +91 97535 28324</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2>📩 Send Your Query</h2>
+      <p class="lead">Have a doubt? Need a 5-day study plan customised for you? Send a message — get a reply on WhatsApp.</p>
+      <div class="contact">
+        <form class="card" id="queryForm" onsubmit="return sendQuery(event)">
+          <label class="field">
+            <label>Name</label>
+            <input type="text" id="qName" required placeholder="Your name" />
+          </label>
+          <label class="field">
+            <label>Email (optional)</label>
+            <input type="email" id="qEmail" placeholder="you@example.com" />
+          </label>
+          <label class="field">
+            <label>Your Query</label>
+            <textarea id="qMsg" required placeholder="E.g. I need a 5-day plan for TCS NQT, I'm weak in DSA..."></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">📤 Send on WhatsApp</button>
+        </form>
+        <div class="card">
+          <h3 style="margin-top:0">Direct WhatsApp</h3>
+          <p style="color:var(--muted)">Fastest way — message instantly.</p>
+          <a class="wa-big" href="https://wa.me/919753528324" target="_blank" rel="noopener">
+            <span class="icon">💬</span>
+            <span>+91 97535 28324</span>
+          </a>
+          <p style="margin-top:18px;color:var(--muted);font-size:14px"><b>Response time:</b> within 2 hours, 9 AM – 11 PM IST.</p>
+          <p style="color:var(--muted);font-size:14px"><b>Free for:</b> doubt-clearing, 5-day plan, mock review.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>NQT-Prep.5D</h4>
+        <p>Crash-prep your TCS National Qualifier Test in 5 days with industry-curated, exam-tested questions and detailed explanations.</p>
+      </div>
+      <div>
+        <h4>Sections</h4>
+        <a href="#aptitude">Aptitude</a>
+        <a href="#verbal">Verbal Ability</a>
+        <a href="#logical">Logical Reasoning</a>
+        <a href="#dsa">DSA Coding</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="https://wa.me/919753528324" target="_blank" rel="noopener">WhatsApp: +91 9753528324</a>
+        <a href="#trainer">Trainer</a>
+        <a href="#contact">Send Query</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 NQT-Prep.5D — Made with ❤ for TCS NQT aspirants.</span>
+      <span>Disclaimer: Predictions based on previous-year trends. Not affiliated with TCS.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav
+  const mb = document.getElementById('menuBtn');
+  const nl = document.getElementById('navList');
+  mb.addEventListener('click', () => nl.classList.toggle('open'));
+  nl.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nl.classList.remove('open')));
+
+  // Tab init for DSA: first tab active
+  document.querySelectorAll('.dsa .tabs').forEach(t => {
+    const btns = t.querySelectorAll('.tab-btn');
+    const panes = t.querySelectorAll('.tab-pane');
+    if (btns[0]) btns[0].classList.add('active');
+    if (panes[0]) panes[0].classList.add('active');
+    btns.forEach(b => b.addEventListener('click', () => {
+      const lang = b.dataset.lang;
+      btns.forEach(x => x.classList.toggle('active', x.dataset.lang === lang));
+      panes.forEach(p => p.classList.toggle('active', p.dataset.lang === lang));
+    }));
+  });
+
+  // Query form → WhatsApp
+  function sendQuery(e) {
+    e.preventDefault();
+    const n = document.getElementById('qName').value.trim();
+    const em = document.getElementById('qEmail').value.trim();
+    const m = document.getElementById('qMsg').value.trim();
+    const text = `Hi Sir,%0AName: ${encodeURIComponent(n)}%0AEmail: ${encodeURIComponent(em||'-')}%0AQuery: ${encodeURIComponent(m)}`;
+    window.open(`https://wa.me/919753528324?text=${text}`, '_blank');
+    return false;
+  }
+</script>
+</body>
+</html>
